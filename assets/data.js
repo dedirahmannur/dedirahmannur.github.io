@@ -75,8 +75,16 @@ window.PORTFOLIO = {
       status: { id: "Naskah siap terbit", en: "Manuscript ready" } },
     { year: 2024,
       title: "The Development of Critical Reading Instruction with Collaborative Virtual Learning Model (CVIOLIN)",
-      kind: { id: "Buku model · bersama Prof. Pratomo Widodo dan Prof. Nur Hidayanto P. S. P.", en: "Model book · with Prof. Pratomo Widodo and Prof. Nur Hidayanto P. S. P." },
-      status: { id: "Literasi Nusantara Abadi · ISBN 978-623-114-607-6", en: "Literasi Nusantara Abadi · ISBN 978-623-114-607-6" } }
+      kind: { id: "Buku referensi · Dedi Rahman Nur, Pratomo Widodo, Nur Hidayanto Pancoro Setyo Putro", en: "Reference book · Dedi Rahman Nur, Pratomo Widodo, Nur Hidayanto Pancoro Setyo Putro" },
+      status: { id: "PT. Literasi Nusantara Abadi Grup, Malang · 125 hlm. · ISBN 978-623-114-607-6", en: "PT. Literasi Nusantara Abadi Grup, Malang · 125 pp. · ISBN 978-623-114-607-6" } },
+    { year: 2017,
+      title: "Daily English Phrases Book",
+      kind: { id: "Buku · Arbain, Dedi Rahman Nur, Akhmad Taufik", en: "Book · Arbain, Dedi Rahman Nur, Akhmad Taufik" },
+      status: { id: "LPPM UWGM, Samarinda · ISBN 9786029675573", en: "LPPM UWGM, Samarinda · ISBN 9786029675573" } },
+    { year: 2017,
+      title: "Basic English Drill",
+      kind: { id: "Buku · Arbain, Dedi Rahman Nur, Akhmad Taufik, Truong Thi Nhu Ngoc", en: "Book · Arbain, Dedi Rahman Nur, Akhmad Taufik, Truong Thi Nhu Ngoc" },
+      status: { id: "Andi Publisher, Yogyakarta · ISBN 9789792963601", en: "Andi Publisher, Yogyakarta · ISBN 9789792963601" } }
   ],
 
   teaching: [
