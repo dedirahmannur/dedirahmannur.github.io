@@ -20,3 +20,7 @@ Atau cukup minta Claude: "tambahkan publikasi baru ke website".
 ## Tombol bahasa
 
 Tambahkan `#en` di akhir alamat untuk langsung membuka versi English, misalnya `https://dedirahmannur.github.io/#en`.
+
+## Penanda versi
+
+Setiap kali `assets/data.js` atau `assets/photo.jpg` diubah, ganti juga angka `?v=...` pada tag `<script src="assets/data.js?v=...">` dan `<img src="assets/photo.jpg?v=...">` di `index.html` dan `cv.html` (misalnya tanggal dan jam hari itu). Tanpa itu, browser pengunjung bisa menampilkan data lama sampai sekitar 10 menit.
