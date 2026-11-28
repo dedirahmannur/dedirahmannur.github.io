@@ -107,6 +107,12 @@ h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.
 .tl p{margin:2px 0 0;font-size:14px;color:var(--n700)}
 .tl em{display:block;font-size:13px;color:var(--muted);margin-top:4px}
 
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:8px}
+.line{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:20px;border-left:4px solid var(--n800)}
+.ly{display:inline-block;padding:2px 10px;border-radius:6px;background:var(--g500);color:var(--n950);font-size:12.5px;font-weight:700}
+.line h4{font:700 17px/1.35 "Plus Jakarta Sans",sans-serif;color:var(--n900);margin-top:10px}
+.line p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.sub{font-size:clamp(24px,2.6vw,30px);color:var(--n900);margin:48px 0 8px}
 .stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
 .stage{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:20px;border-top:4px solid var(--g500)}
 .stage h4{font-size:20px;color:var(--n900);display:flex;gap:10px;align-items:center}
@@ -223,7 +229,7 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
 .hero .wrap{grid-template-columns:1fr}
 .statcard{grid-template-columns:repeat(3,minmax(0,1fr))}
 .about,.contact,.collab,.cols{grid-template-columns:1fr}
-.stages,.road{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stages,.road,.lines{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
 .nav .wrap{min-height:64px;gap:10px}
@@ -231,7 +237,7 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
 .bn{font-size:15px}
 .statcard{grid-template-columns:repeat(2,minmax(0,1fr))}
 .stat:last-child{grid-column:1/-1}
-.hl,.fg,.courses,.stages,.road{grid-template-columns:1fr}
+.hl,.fg,.courses,.stages,.road,.lines{grid-template-columns:1fr}
 .pub,.cta{grid-template-columns:1fr}
 .frame{width:min(100%,240px);order:-1;margin-bottom:12px}
 .cap{padding:36px 14px 12px}.cap b{font-size:14px}
@@ -280,16 +286,16 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
       <span class="badge"><svg class="ico" style="width:16px;height:16px"><use href="#i-award"/></svg><span class="id">Dosen Pendidikan Bahasa Inggris · FKIP UWGM</span><span class="en">English Education Lecturer · FKIP UWGM</span></span>
       <h1>Dr. Dedi Rahman Nur, <span>S.Pd., M.Pd.</span></h1>
       <p class="aff"><b><span class="id">Program Studi Pendidikan Bahasa Inggris</span><span class="en">English Education Study Program</span></b><i><span class="id">Fakultas Keguruan dan Ilmu Pendidikan — Universitas Widya Gama Mahakam Samarinda</span><span class="en">Faculty of Teacher Training and Education — Universitas Widya Gama Mahakam Samarinda</span></i></p>
-      <p class="bio"><span class="id">Akademisi dan peneliti di bidang membaca kritis (critical reading) untuk mahasiswa EFL. Pengembang model CVIOLIN (<i>Collaborative Virtual Learning Model</i>), editor dan reviewer jurnal ilmiah, serta narasumber penulisan artikel dan pengelolaan jurnal.</span><span class="en">Academic and researcher in critical reading for EFL university students. Developer of the CVIOLIN model (<i>Collaborative Virtual Learning Model</i>), journal editor and reviewer, and speaker on article writing and journal management.</span></p>
+      <p class="bio"><span class="id">Akademisi dan peneliti di bidang membaca kritis (critical reading) untuk mahasiswa EFL: model pembelajaran, pembelajaran kolaboratif dan berbasis teknologi, hingga membaca kritis berita dan sumber digital. Juga editor dan reviewer jurnal ilmiah serta narasumber penulisan artikel dan pengelolaan jurnal.</span><span class="en">Academic and researcher in critical reading for EFL university students: instructional models, collaborative and technology-enhanced learning, and critical reading of news and digital sources. Also a journal editor and reviewer, and speaker on article writing and journal management.</span></p>
       <p class="lab"><span class="id">BIDANG KEPAKARAN</span><span class="en">RESEARCH INTERESTS</span></p>
-      <ul class="tags"><li>Critical Reading</li><li>English Language Teaching</li><li>Collaborative Virtual Learning</li><li>Technology-Enhanced Learning</li><li><span class="id">Pengelolaan Jurnal &amp; OJS</span><span class="en">Journal Management &amp; OJS</span></li></ul>
+      <ul class="tags"><li>Critical Reading</li><li>English Language Teaching</li><li>Collaborative Learning</li><li>Technology-Enhanced Learning</li><li><span class="id">Pengelolaan Jurnal &amp; OJS</span><span class="en">Journal Management &amp; OJS</span></li></ul>
       <p class="lab"><span class="id">INDEKSASI &amp; PROFIL AKADEMIK</span><span class="en">INDEXING &amp; ACADEMIC PROFILES</span></p>
       <ul class="ids" id="ids"></ul>
     </div>
     <div class="frame">
       <div class="portrait">
         <img src="assets/photo.jpg?v=20261128-1725" alt="Dr. Dedi Rahman Nur" width="544" height="821">
-        <div class="cap"><small><span class="id">PENGEMBANG MODEL</span><span class="en">MODEL DEVELOPER</span></small><b>CVIOLIN · Critical Reading</b></div>
+        <div class="cap"><small><span class="id">FOKUS RISET</span><span class="en">RESEARCH FOCUS</span></small><b>Critical Reading · EFL</b></div>
       </div>
     </div>
   </div>
@@ -313,7 +319,7 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
       <span class="kick"><span class="id">PROFIL &amp; REKAM JEJAK</span><span class="en">PROFILE &amp; TRACK RECORD</span></span>
       <h2 class="ttl"><span class="id">Membaca kritis sebagai keterampilan berpikir</span><span class="en">Critical reading as a thinking skill</span></h2>
       <div class="bar"></div>
-      <p><span class="id">Lahir di Samarinda, menempuh S1 dan S2 Pendidikan Bahasa Inggris di Universitas Mulawarman, lalu menyelesaikan program doktor di Universitas Negeri Yogyakarta pada Maret 2024. Disertasinya mengembangkan CVIOLIN, model pembelajaran membaca kritis kolaboratif berbasis lingkungan belajar virtual yang terbukti efektif di tiga kampus di Kalimantan Timur.</span><span class="en">Born in Samarinda, he completed his bachelor's and master's degrees in English Education at Universitas Mulawarman and his doctorate at Universitas Negeri Yogyakarta in March 2024. His dissertation developed CVIOLIN, a collaborative virtual model for critical reading that proved effective at three campuses in East Kalimantan.</span></p>
+      <p><span class="id">Lahir di Samarinda, menempuh S1 dan S2 Pendidikan Bahasa Inggris di Universitas Mulawarman, lalu menyelesaikan program doktor di Universitas Negeri Yogyakarta pada Maret 2024. Sejak disertasinya, ia meneliti membaca kritis dari berbagai sisi: model pembelajaran kolaboratif virtual (CVIOLIN), pembelajaran mobile, gamifikasi, multimedia, hingga membaca kritis berita global dan sumber digital.</span><span class="en">Born in Samarinda, he completed his bachelor's and master's degrees in English Education at Universitas Mulawarman and his doctorate at Universitas Negeri Yogyakarta in March 2024. Since his dissertation he has studied critical reading from several angles: a collaborative virtual model (CVIOLIN), mobile learning, gamification, multimedia, and critical reading of global news and digital sources.</span></p>
       <p><span class="id">Sejak 2014 mengajar di Program Studi Pendidikan Bahasa Inggris UWGM. Ia juga editor dan reviewer di tujuh jurnal, serta rutin menjadi narasumber penulisan artikel ilmiah, manajemen referensi, dan pengelolaan jurnal.</span><span class="en">He has taught in UWGM's English Education Study Program since 2014, serves as editor or reviewer for seven journals, and regularly speaks on article writing, reference management, and journal management.</span></p>
       <div class="hl">
         <div class="hlc"><span class="si"><svg class="ico"><use href="#i-award"/></svg></span><div><h4>Relawan Jurnal Indonesia</h4><p><span class="id">Anggota dan Dewan Pengawas</span><span class="en">Member and Supervisory Board</span></p></div></div>
@@ -344,10 +350,21 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
   <div class="wrap">
     <div class="center">
       <span class="kick"><span class="id">FOKUS RISET</span><span class="en">RESEARCH FOCUS</span></span>
-      <h2 class="ttl"><span class="id">Model CVIOLIN: enam tahap membaca kritis</span><span class="en">The CVIOLIN model: six stages of critical reading</span></h2>
+      <h2 class="ttl"><span class="id">Membaca kritis (critical reading) dalam pendidikan bahasa Inggris</span><span class="en">Critical reading in English language education</span></h2>
       <div class="bar"></div>
-      <p class="lead"><span class="id">CVIOLIN (<i>Collaborative Virtual Learning Model</i>) divalidasi ahli (95,96%) dan terbukti efektif dalam kuasi-eksperimen di tiga kampus di Kalimantan Timur (t = 20,364; p &lt; 0,05).</span><span class="en">CVIOLIN (<i>Collaborative Virtual Learning Model</i>) was expert-validated (95.96%) and proved effective in a quasi-experiment at three campuses in East Kalimantan (t = 20.364; p &lt; .05).</span></p>
+      <p class="lead"><span class="id">Seluruh penelitian berangkat dari satu pertanyaan: bagaimana mahasiswa EFL belajar membaca secara kritis, bukan sekadar memahami teks. Setiap studi menguji jalur yang berbeda.</span><span class="en">All studies start from one question: how EFL students learn to read critically, not merely to comprehend. Each study tests a different route.</span></p>
     </div>
+    <div class="lines">
+      <div class="line"><span class="ly">2024</span><h4><span class="id">Model pembelajaran kolaboratif virtual (CVIOLIN)</span><span class="en">A collaborative virtual model (CVIOLIN)</span></h4><p><span class="id">Disertasi R&amp;D dan kuasi-eksperimen di tiga kampus Kalimantan Timur; validasi ahli 95,96%, efektif (t = 20,364; p &lt; 0,05).</span><span class="en">Doctoral R&amp;D and a three-campus quasi-experiment in East Kalimantan; expert validation 95.96%, effective (t = 20.364; p &lt; .05).</span></p></div>
+      <div class="line"><span class="ly">2026</span><h4><span class="id">Membaca kritis kolaboratif berbasis mobile (MALL)</span><span class="en">Collaborative mobile critical reading (MALL)</span></h4><p><span class="id">Analisis kebutuhan 55 mahasiswa dan 5 dosen di Kalimantan Timur.</span><span class="en">Needs analysis with 55 students and 5 lecturers in East Kalimantan.</span></p></div>
+      <div class="line"><span class="ly">2026</span><h4><span class="id">Membaca kritis berita global (GNAM)</span><span class="en">Critical reading of global news (GNAM)</span></h4><p><span class="id">72 mahasiswa Hubungan Internasional; deteksi bias dan framing paling menantang.</span><span class="en">72 International Relations students; detecting bias and framing was hardest.</span></p></div>
+      <div class="line"><span class="ly">2026</span><h4><span class="id">Evaluasi sumber digital</span><span class="en">Evaluating digital sources</span></h4><p><span class="id">Kerangka konseptual untuk menilai klaim dan sumber di web sebagai bagian dari membaca kritis.</span><span class="en">A conceptual framework for judging online claims and sources as part of critical reading.</span></p></div>
+      <div class="line"><span class="ly">2025</span><h4><span class="id">Multimedia dan Triple E Framework</span><span class="en">Multimedia and the Triple E Framework</span></h4><p><span class="id">Keterlibatan 32 mahasiswa; literasi digital dosen menentukan keberhasilan.</span><span class="en">Engagement of 32 students; lecturer digital literacy is decisive.</span></p></div>
+      <div class="line"><span class="ly">2025</span><h4><span class="id">Gamifikasi sebagai kesiapan membaca kritis</span><span class="en">Gamification as critical-reading readiness</span></h4><p><span class="id">Analisis sekunder tiga platform (n = 79): kosakata dan pemantauan diri sebagai fondasi.</span><span class="en">Secondary analysis of three platforms (n = 79): vocabulary and self-monitoring as foundations.</span></p></div>
+    </div>
+
+    <h3 class="sub"><span class="id">Enam dimensi membaca kritis</span><span class="en">Six dimensions of critical reading</span></h3>
+    <p class="lead" style="margin:0 0 22px"><span class="id">Kerangka yang dipakai lintas penelitian mengikuti kategori membaca kritis Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016). Teknik di bawah tiap dimensi adalah yang diterapkan dalam model CVIOLIN.</span><span class="en">The framework used across studies follows the critical reading categories of Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016). The technique under each dimension is the one applied in the CVIOLIN model.</span></p>
     <div class="stages">
       <div class="stage"><h4>Comprehension</h4><p><span class="id">Merangkum informasi dan mengenali konsekuensinya.</span><span class="en">Summarizing information and recognizing its consequences.</span></p><p class="src">Preview, click and clunk, get the gist · Klingner &amp; Vaughn (1996)</p></div>
       <div class="stage"><h4>Analysis</h4><p><span class="id">Mengenali dan memakai unsur teks untuk memahami.</span><span class="en">Recognizing and using textual elements to aid comprehension.</span></p><p class="src">Wrap up · Klingner &amp; Vaughn (1996)</p></div>
@@ -356,10 +373,12 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
       <div class="stage"><h4>Hidden knowledge</h4><p><span class="id">Mengaitkan pengetahuan disiplin dengan konteks sosial dan kewargaan.</span><span class="en">Relating disciplinary knowledge to social and civic contexts.</span></p><p class="src">Hidden (3H) · Graham &amp; Wong (1993)</p></div>
       <div class="stage"><h4>Connection</h4><p><span class="id">Menghubungkan pengalaman pribadi dengan literatur akademik.</span><span class="en">Connecting personal experience with academic literature.</span></p><p class="src">Significance (CAATS) · Moss &amp; Loh-Hagan (2016)</p></div>
     </div>
-    <p class="basis"><span class="id"><b>Dasar teori.</b> Enam tahap mengikuti kategori membaca kritis Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Landasan pendukung: critical language awareness (Wallace, 1998), literasi kritis (Freire, 2000), taksonomi Bloom revisi (Anderson &amp; Krathwohl, 2001), dan berpikir kritis (Facione, 2011).</span><span class="en"><b>Theoretical basis.</b> The six stages follow the critical reading categories of Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Supporting foundations: critical language awareness (Wallace, 1998), critical literacy (Freire, 2000), revised Bloom's taxonomy (Anderson &amp; Krathwohl, 2001), and critical thinking (Facione, 2011).</span></p>
+    <p class="basis"><span class="id"><b>Landasan teori.</b> Manarin dkk. (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>; critical language awareness (Wallace, 1998); literasi kritis (Freire, 2000); taksonomi Bloom revisi (Anderson &amp; Krathwohl, 2001); berpikir kritis (Facione, 2011).</span><span class="en"><b>Theoretical basis.</b> Manarin et al. (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>; critical language awareness (Wallace, 1998); critical literacy (Freire, 2000); revised Bloom's taxonomy (Anderson &amp; Krathwohl, 2001); critical thinking (Facione, 2011).</span></p>
+
     <div class="collab">
       <div class="panel">
-        <h3><span class="id">Lima syarat kolaborasi (Laal, 2013)</span><span class="en">Five conditions of collaboration (Laal, 2013)</span></h3>
+        <h3><span class="id">Membaca kritis secara kolaboratif</span><span class="en">Reading critically together</span></h3>
+        <p class="small" style="margin:0 0 12px"><span class="id">Makna teks dibangun lewat dialog antarpembaca (Mochizuki &amp; Tsubakimoto, 2021), berlandaskan teori sosiokultural Vygotsky (1978). Lima syarat kolaborasi menurut Laal (2013):</span><span class="en">Meaning is built through dialogue among readers (Mochizuki &amp; Tsubakimoto, 2021), grounded in Vygotsky's (1978) sociocultural theory. Laal's (2013) five conditions:</span></p>
         <ul class="crit">
           <li><b><span class="id">Saling ketergantungan positif</span><span class="en">Positive interdependence</span></b><span class="id">Anggota saling bergantung dan berbagi tanggung jawab.</span><span class="en">Members rely on one another and share responsibility.</span></li>
           <li><b><span class="id">Interaksi bermakna</span><span class="en">Meaningful interaction</span></b><span class="id">Anggota saling membantu dan mendorong untuk belajar.</span><span class="en">Members help and encourage one another to learn.</span></li>
@@ -369,14 +388,13 @@ footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g
         </ul>
       </div>
       <div class="panel">
-        <h3><span class="id">Kolaborasi dalam alur CVIOLIN</span><span class="en">Collaboration in the CVIOLIN flow</span></h3>
+        <h3><span class="id">Contoh penerapan: alur CVIOLIN</span><span class="en">Example in practice: the CVIOLIN flow</span></h3>
         <ol class="flow">
           <li><b><span class="id">Membaca bersama dalam kelompok</span><span class="en">Reading together in groups</span></b><span class="id">Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) pada teks pro-kontra dan video.</span><span class="en">Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) on pro-con texts and videos.</span></li>
           <li><b><span class="id">Peta node-link bersama</span><span class="en">Shared node-link maps</span></b><span class="id">Klaim dan bukti dari banyak sumber dihubungkan untuk ditafsirkan dan dievaluasi.</span><span class="en">Claims and evidence from many sources are linked for interpretation and evaluation.</span></li>
           <li><b><span class="id">Forum "The Beginning"</span><span class="en">"The Beginning" forum</span></b><span class="id">Argumen awal diunggah; teman dan dosen memberi umpan balik.</span><span class="en">Initial arguments are posted; peers and the lecturer give feedback.</span></li>
           <li><b><span class="id">Forum "The Final Outlook"</span><span class="en">"The Final Outlook" forum</span></b><span class="id">Argumen direvisi dan diperkuat dengan sumber baru.</span><span class="en">Arguments are revised and strengthened with new sources.</span></li>
         </ol>
-        <p class="small"><span class="id">Landasan: teori sosiokultural Vygotsky (1978) dan dialog antarpembaca (Mochizuki &amp; Tsubakimoto, 2021).</span><span class="en">Grounded in Vygotsky's (1978) sociocultural theory and reader dialogue (Mochizuki &amp; Tsubakimoto, 2021).</span></p>
       </div>
     </div>
   </div>
