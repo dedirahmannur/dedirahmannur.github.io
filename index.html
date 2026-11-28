@@ -73,6 +73,15 @@ h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:
 .stages p{margin:8px 0 0;color:var(--muted);font-size:15px}
 .stages .src{font-size:13.5px;color:var(--pen);margin-top:10px}
 .basis{margin:24px 0 0;font-size:15px;max-width:72em;padding:16px 18px;background:var(--bg);border-left:3px solid var(--hl)}
+.sub{font-size:clamp(24px,2.6vw,30px);margin:44px 0 10px}
+.lede{margin:0 0 22px;max-width:72em}
+.collab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.cap{font-weight:600;margin:0 0 10px;font-size:15px}
+.crit,.flow{margin:0;padding:0;list-style:none;counter-reset:f}
+.crit li,.flow li{padding:12px 0;border-top:1px solid var(--rule);font-size:15px;color:var(--muted)}
+.crit b,.flow b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.flow li{position:relative;padding-left:44px}
+.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--pen);color:var(--bg);font-weight:600;font-size:14px;display:grid;place-items:center}
 .statement{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:36px}
 .statement p{margin:0 0 14px}
 
@@ -129,7 +138,7 @@ footer p{margin:10px 0 0}
 @media(max-width:600px){
 .links{display:none}
 .facts{gap:10px}.facts span{font-size:13px}
-.stages,.statement,.grid2{grid-template-columns:1fr}
+.stages,.statement,.grid2,.collab{grid-template-columns:1fr}
 .stages div:not(:nth-child(3n+1)){padding-left:0;border-left:0}
 .pubs li,.talks li{grid-template-columns:1fr;gap:6px}
 .pubs .note{grid-column:auto}
@@ -195,6 +204,29 @@ table{font-size:13.5px}
       <div><h3>Connection</h3><p><span class="id">Menghubungkan pengalaman pribadi dengan literatur akademik.</span><span class="en">Connecting personal experience with academic literature.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Significance (CAATS) · Moss &amp; Loh-Hagan (2016)</p></div>
     </div>
     <p class="basis"><span class="id"><b>Dasar teori.</b> Enam tahap mengikuti kategori membaca kritis Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Teknik tiap tahap diadaptasi dari Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996), strategi 3H (Graham &amp; Wong, 1993), node-link representations (Mochizuki &amp; Tsubakimoto, 2021), dan CAATS (Moss &amp; Loh-Hagan, 2016). Landasan pendukung: critical language awareness (Wallace, 1998), literasi kritis Freire (2000), taksonomi Bloom revisi (Anderson &amp; Krathwohl, 2001), dan berpikir kritis (Facione, 2011).</span><span class="en"><b>Theoretical basis.</b> The six stages follow the critical reading categories of Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Stage techniques are adapted from Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996), the 3H strategy (Graham &amp; Wong, 1993), node-link representations (Mochizuki &amp; Tsubakimoto, 2021), and CAATS (Moss &amp; Loh-Hagan, 2016). Supporting foundations: critical language awareness (Wallace, 1998), Freirean critical literacy (Freire, 2000), revised Bloom's taxonomy (Anderson &amp; Krathwohl, 2001), and critical thinking (Facione, 2011).</span></p>
+    <h3 class="sub"><span class="id">Unsur kolaboratif dalam membaca kritis</span><span class="en">Collaborative elements of critical reading</span></h3>
+    <p class="lede"><span class="id">Makna teks tidak dibangun sendirian, tetapi melalui dialog antarpembaca yang menghasilkan beragam tafsiran (Mochizuki &amp; Tsubakimoto, 2021). Landasannya adalah teori sosiokultural Vygotsky (1978): belajar terjadi lewat interaksi dan scaffolding dalam zona perkembangan proksimal.</span><span class="en">Textual meaning is not built alone but through dialogue among readers that yields multiple interpretations (Mochizuki &amp; Tsubakimoto, 2021). The basis is Vygotsky's (1978) sociocultural theory: learning happens through interaction and scaffolding within the zone of proximal development.</span></p>
+    <div class="collab">
+      <div>
+        <p class="cap"><span class="id">Lima syarat pembelajaran kolaboratif (Laal, 2013)</span><span class="en">Five conditions of collaborative learning (Laal, 2013)</span></p>
+        <ul class="crit">
+          <li><b><span class="id">Saling ketergantungan positif</span><span class="en">Positive interdependence</span></b><span class="id">Anggota saling bergantung dan berbagi tanggung jawab atas tujuan bersama.</span><span class="en">Members rely on one another and share responsibility for a common goal.</span></li>
+          <li><b><span class="id">Interaksi bermakna</span><span class="en">Meaningful interaction</span></b><span class="id">Anggota saling membantu dan mendorong untuk belajar.</span><span class="en">Members help and encourage one another to learn.</span></li>
+          <li><b><span class="id">Akuntabilitas individu</span><span class="en">Individual accountability</span></b><span class="id">Setiap anggota bertanggung jawab atas tugasnya.</span><span class="en">Each member is accountable for assigned tasks.</span></li>
+          <li><b><span class="id">Keterampilan sosial</span><span class="en">Social skills</span></b><span class="id">Membangun kepercayaan, kepemimpinan, pengambilan keputusan, dan komunikasi.</span><span class="en">Trust-building, leadership, decision-making, and communication.</span></li>
+          <li><b><span class="id">Evaluasi diri kelompok</span><span class="en">Group self-evaluation</span></b><span class="id">Kelompok menilai sendiri proses kerjanya.</span><span class="en">The group reviews its own process.</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="cap"><span class="id">Kolaborasi dalam alur CVIOLIN (LMS Moodle)</span><span class="en">Collaboration in the CVIOLIN flow (Moodle LMS)</span></p>
+        <ol class="flow">
+          <li><b><span class="id">Membaca bersama dalam kelompok</span><span class="en">Reading together in groups</span></b><span class="id">Kelompok kecil memakai Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) sebelum, saat, dan sesudah membaca teks pro-kontra dan video.</span><span class="en">Small groups use Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) before, during, and after reading pro-con texts and videos.</span></li>
+          <li><b><span class="id">Peta node-link bersama</span><span class="en">Shared node-link maps</span></b><span class="id">Klaim dan bukti dari banyak sumber daring dihubungkan dalam peta konsep untuk ditafsirkan dan dievaluasi.</span><span class="en">Claims and evidence from many online sources are linked in concept maps for interpretation and evaluation.</span></li>
+          <li><b><span class="id">Forum "The Beginning"</span><span class="en">"The Beginning" forum</span></b><span class="id">Mahasiswa mengunggah argumen awal; teman dan dosen memberi umpan balik.</span><span class="en">Students post initial arguments; peers and the lecturer give feedback.</span></li>
+          <li><b><span class="id">Forum "The Final Outlook"</span><span class="en">"The Final Outlook" forum</span></b><span class="id">Mahasiswa merevisi argumen berdasarkan umpan balik, memperkuat atau menambah sumber.</span><span class="en">Students revise their arguments from the feedback, reinforcing or adding sources.</span></li>
+        </ol>
+      </div>
+    </div>
     <div class="statement">
       <div>
         <p><span class="id"><b>Perluasan 2025–2026.</b> Studi lanjutan menguji kebutuhan membaca kritis kolaboratif berbasis mobile, gamifikasi sebagai kesiapan membaca kritis, membaca kritis berita global bagi mahasiswa Hubungan Internasional, keterlibatan multimedia (Triple E), dan LMS asinkron.</span><span class="en"><b>2025–2026 extensions.</b> Follow-up studies examined collaborative mobile critical reading, gamification as critical-reading readiness, critical reading of global news for International Relations students, multimedia engagement (Triple E), and asynchronous LMS delivery.</span></p>
