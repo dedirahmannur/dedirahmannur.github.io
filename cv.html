@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Curriculum Vitae Dr. Dedi Rahman Nur, S.Pd., M.Pd. — Universitas Widya Gama Mahakam Samarinda (Bahasa Indonesia / English).">
+<title>CV Dedi Rahman Nur</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: journal-masthead CV — identity column (contact, author IDs, skills) beside a main column of editorial roles, career, education and events */
+:root{
+  --paper:#f4f6f5; --sheet:#ffffff; --ink:#15292b; --muted:#566a6c; --rule:#d5dedd;
+  --teal:#0f4c4f; --teal-soft:#e3eeed; --gold:#b7791f;
+  --display:"Newsreader", Georgia, "Times New Roman", serif;
+  --body:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0e1617; --sheet:#152022; --ink:#e3ecea; --muted:#9db0ae; --rule:#2a3a3c;
+  --teal:#7fc4c2; --teal-soft:#1c3133; --gold:#e3b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0e1617; --sheet:#152022; --ink:#e3ecea; --muted:#9db0ae; --rule:#2a3a3c;
+  --teal:#7fc4c2; --teal-soft:#1c3133; --gold:#e3b25c; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 48px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:2px}
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
+.page{max-width:1080px;margin:0 auto;background:var(--sheet);border:1px solid var(--rule)}
+
+/* Masthead */
+.mast{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;padding:36px 40px 30px;border-bottom:3px double var(--rule)}
+.mono-badge{width:92px;height:92px;border-radius:50%;background:var(--teal);color:var(--sheet);display:grid;place-items:center;
+  font-family:var(--display);font-size:38px;font-weight:500;letter-spacing:.02em}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.mast h1{font-size:clamp(28px,4.4vw,44px);line-height:1.1}
+.mast h1 .deg{font-size:.55em;color:var(--muted);font-weight:400;white-space:nowrap}
+.role{margin:10px 0 0;color:var(--muted);max-width:62ch}
+.role strong{color:var(--ink);font-weight:600}
+
+/* Body grid */
+.grid{display:grid;grid-template-columns:300px 1fr}
+aside{border-right:1px solid var(--rule);padding:28px 28px 36px;display:flex;flex-direction:column;gap:30px;min-width:0}
+main{padding:28px 40px 40px;display:flex;flex-direction:column;gap:38px;min-width:0}
+.label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;
+  padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h2{font-size:24px;margin-bottom:16px;display:flex;align-items:baseline;gap:10px}
+h2 small{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:400}
+
+/* Contact */
+.contact{display:flex;flex-direction:column;gap:10px;font-size:14px}
+.email{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.email code{font-family:var(--mono);font-size:13px;user-select:all;word-break:break-all}
+.copy{font:500 12px var(--body);border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:3px 9px;border-radius:3px;cursor:pointer}
+.copy:hover{border-color:var(--teal)}
+
+/* Author IDs */
+.ids{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.ids li{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 0;border-bottom:1px dotted var(--rule);font-size:13.5px;align-items:baseline}
+.ids li:last-child{border-bottom:0}
+.ids a{font-weight:500;text-decoration:none}
+.ids a:hover{text-decoration:underline}
+.ids span{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+
+/* Skills */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}
+
+.rji{font-size:14px;color:var(--muted)}
+.rji b{color:var(--ink);font-weight:600}
+.rji .stat{font-family:var(--display);font-size:34px;color:var(--teal);line-height:1;display:block;margin-top:10px}
+
+/* Profile */
+.lead{font-family:var(--display);font-size:19px;line-height:1.55;max-width:64ch;margin:0}
+
+/* Editorial board — masthead style */
+.board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--rule)}
+.board li{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:3px}
+.board li:nth-child(even){padding-left:16px;border-left:1px solid var(--rule)}
+.board li:last-child:nth-child(odd){grid-column:1/-1}
+.board .pos{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.board a{font-family:var(--display);font-size:17px;line-height:1.3;text-decoration:none;color:var(--ink)}
+.board a:hover{color:var(--teal);text-decoration:underline}
+.board .sub{font-size:13px;color:var(--muted)}
+
+/* Timeline */
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.tl li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.tl li:last-child{border-bottom:0}
+.tl .when{font-family:var(--mono);font-size:12.5px;color:var(--teal);font-variant-numeric:tabular-nums;padding-top:3px}
+.tl h3{font-size:18px;line-height:1.3}
+.tl p{margin:2px 0 0;color:var(--muted);font-size:14px}
+
+/* Events */
+.events{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.events li{break-inside:avoid;padding:8px 0 8px 18px;position:relative;font-size:14.5px;border-bottom:1px dotted var(--rule)}
+.events li::before{content:"";position:absolute;left:0;top:16px;width:7px;height:7px;background:var(--gold);border-radius:1px}
+.events a{color:var(--ink);text-decoration:none}
+.events a:hover{color:var(--teal);text-decoration:underline}
+
+/* Activity timeline */
+.act{list-style:none;margin:0;padding:0;border-left:2px solid var(--teal-soft);margin-left:4px}
+.act li{display:grid;grid-template-columns:104px 1fr;gap:18px;padding:12px 0 12px 18px;position:relative}
+.act li::before{content:"";position:absolute;left:-6px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--sheet);border:2px solid var(--teal)}
+.act time{font-family:var(--mono);font-size:12px;color:var(--teal);font-variant-numeric:tabular-nums;padding-top:3px}
+.act h3{font-size:17px;line-height:1.3;margin-top:4px}
+.act h3 a{color:var(--ink);text-decoration:none}
+.act h3 a:hover{color:var(--teal);text-decoration:underline}
+.act p{margin:3px 0 0;font-size:13.5px;color:var(--muted)}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);padding:1px 7px;border-radius:2px}
+.tag.key{color:var(--gold);border-color:var(--gold)}
+
+/* Publications */
+.pubs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.pubs li{display:grid;grid-template-columns:56px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:14.5px;line-height:1.55}
+.pubs .yr{font-family:var(--display);font-size:20px;color:var(--teal);line-height:1.2}
+.pubs a{color:var(--ink);text-decoration-color:var(--rule)}
+.pubs a:hover{color:var(--teal)}
+.pubs b{font-weight:600}
+.idx{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;padding:1px 6px;border-radius:2px;margin-right:4px;vertical-align:1px;border:1px solid currentColor}
+.idx-s{color:var(--gold)}
+.idx-2{color:var(--teal)}
+.idx-3{color:var(--muted)}
+.profiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.profiles a{display:flex;flex-direction:column;gap:4px;height:100%;padding:16px 16px 14px;border:1px solid var(--rule);border-top:3px solid var(--teal);border-radius:3px;text-decoration:none;color:var(--ink);background:var(--paper)}
+.profiles a:hover{border-color:var(--teal);color:var(--ink)}
+.profiles .pname{font-family:var(--display);font-size:20px;line-height:1.2}
+.profiles .pid{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;word-break:break-all}
+.profiles .pgo{margin-top:8px;font-size:13px;font-weight:500;color:var(--teal)}
+@media (max-width:560px){.profiles{grid-template-columns:1fr}}
+.note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+
+.photo{width:128px;height:160px;object-fit:cover;object-position:center top;border-radius:4px;border:1px solid var(--rule);display:block;max-width:100%;background:var(--teal-soft)}
+
+.foot{padding:16px 40px;border-top:3px double var(--rule);font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+
+@media (max-width:820px){
+  .grid{grid-template-columns:1fr}
+  aside{border-right:0;border-bottom:1px solid var(--rule);order:2}
+  main{order:1}
+  .board{grid-template-columns:1fr}
+  .board li:nth-child(even){padding-left:0;border-left:0}
+}
+@media (max-width:560px){
+  body{padding-block:0 24px}
+  .page{border-left:0;border-right:0}
+  .mast{grid-template-columns:1fr;padding:26px 4px 22px;gap:16px}
+  .mono-badge{width:68px;height:68px;font-size:28px}
+  aside,main{padding-left:4px;padding-right:4px}
+  .foot{padding-left:4px;padding-right:4px}
+  .tl li{grid-template-columns:1fr;gap:2px}
+  .act li{grid-template-columns:1fr;gap:2px}
+  .pubs li{grid-template-columns:1fr;gap:2px}
+  .photo{width:96px;height:120px}
+}
+@media (prefers-reduced-motion:no-preference){a,.copy{transition:color .15s,border-color .15s}}
+
+/* Language switch */
+:root[data-lang="en"] .l-id{display:none}
+:root:not([data-lang="en"]) .l-en{display:none}
+.mast{grid-template-columns:auto 1fr auto}
+.lang{align-self:start;display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper);gap:2px}
+.lang button{font:600 12px var(--mono);letter-spacing:.08em;border:0;background:transparent;color:var(--muted);padding:5px 12px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--teal);color:var(--sheet)}
+.lang button:hover:not([aria-pressed="true"]){color:var(--ink)}
+@media (max-width:560px){.mast{grid-template-columns:auto 1fr;align-items:start}.mast-text{grid-column:1/-1}.lang{justify-self:end;grid-row:1;grid-column:2}}
+</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<div class="page">
+  <header class="mast">
+    <img class="photo" src="assets/photo.jpg" alt="Dr. Dedi Rahman Nur" width="360" height="450">
+    <div class="mast-text">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <p style="margin:0 0 8px;font-size:14px"><a href="./"><span class="l-id">← Portofolio lengkap</span><span class="l-en">← Full portfolio</span></a></p>
+      <h1>Dr. Dedi Rahman Nur <span class="deg">S.Pd., M.Pd.</span></h1>
+      <p class="role"><span class="l-id"><strong>Ketua LPPM Universitas Widya Gama Mahakam Samarinda</strong> · Lektor Kepala · Dosen Tetap Pendidikan Bahasa Inggris, FKIP UWGM · Editor dan reviewer jurnal ilmiah · Samarinda, Kalimantan Timur</span><span class="l-en"><strong>Head of the Institute for Research and Community Service (LPPM), Universitas Widya Gama Mahakam Samarinda</strong> · Associate Professor (Lektor Kepala) · Permanent Lecturer in English Education, FKIP UWGM · Journal editor and reviewer · Samarinda, East Kalimantan, Indonesia</span></p>
+    </div>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" id="btnId" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" id="btnEn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <aside>
+      <section>
+        <p class="label"><span class="l-id">Kontak</span><span class="l-en">Contact</span></p>
+        <div class="contact">
+          <div class="email">
+            <code id="mail">dedirahmannur@uwgm.ac.id</code>
+            <button class="copy" id="copyBtn" type="button"><span class="l-id">Salin</span><span class="l-en">Copy</span></button>
+          </div>
+          <a href="https://www.youtube.com/channel/UClwa7R5wGhSbKf9aL9RhG8g" target="_blank" rel="noopener"><span class="l-id">Kanal YouTube: tutorial jurnal &amp; teknologi</span><span class="l-en">YouTube channel: journal &amp; technology tutorials</span></a>
+          <a href="https://sites.google.com/uwgm.ac.id/dedirahmannur" target="_blank" rel="noopener"><span class="l-id">Situs pribadi (Google Sites)</span><span class="l-en">Personal website (Google Sites)</span></a>
+        </div>
+      </section>
+
+      <section>
+        <p class="label"><span class="l-id">Profil Peneliti</span><span class="l-en">Researcher Profiles</span></p>
+        <ul class="ids">
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57209175922" target="_blank" rel="noopener">Scopus</a><span>57209175922</span></li>
+          <li><a href="https://sinta.kemdiktisaintek.go.id/authors/profile/212077" target="_blank" rel="noopener">SINTA</a><span>212077</span></li>
+          <li><a href="https://orcid.org/0000-0001-7766-8971" target="_blank" rel="noopener">ORCID</a><span>0000-0001-7766-8971</span></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/GQB-3352-2022" target="_blank" rel="noopener">Web of Science</a><span>GQB-3352-2022</span></li>
+          <li><a href="https://scholar.google.co.id/citations?user=9-sKIB8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><span>9-sKIB8AAAAJ</span></li>
+          <li><a href="https://garuda.kemdikbud.go.id/author/view/4338799" target="_blank" rel="noopener">Garuda</a><span>4338799</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <p class="label"><span class="l-id">Keahlian</span><span class="l-en">Expertise</span></p>
+        <ul class="chips">
+          <li><span class="l-id">Akreditasi Jurnal</span><span class="l-en">Journal Accreditation</span></li>
+          <li><span class="l-id">Indeksasi DOAJ</span><span class="l-en">DOAJ Indexing</span></li>
+          <li><span class="l-id">Setup OJS</span><span class="l-en">OJS Setup</span></li>
+          <li><span class="l-id">Pembuatan OJS Baru</span><span class="l-en">New OJS Development</span></li>
+          <li><span class="l-id">Manajemen Referensi (Mendeley)</span><span class="l-en">Reference Management (Mendeley)</span></li>
+          <li><span class="l-id">Pengajaran Bahasa Inggris</span><span class="l-en">English Language Teaching</span></li>
+        </ul>
+      </section>
+
+      <section class="rji">
+        <p class="label"><span class="l-id">Organisasi</span><span class="l-en">Organizations</span></p>
+        <b>Relawan Jurnal Indonesia</b><br>
+        <span class="l-id">Anggota dan Dewan Pengawas</span><span class="l-en">Member and Supervisory Board</span><br>
+        <span class="l-id">No. anggota</span><span class="l-en">Member no.</span> <a href="https://anggota.relawanjurnal.id/1616640482" target="_blank" rel="noopener">1616640482</a>
+        <span class="stat">12×</span>
+        <span class="l-id">tercatat sebagai narasumber</span><span class="l-en">recorded as a resource speaker</span>
+      </section>
+    </aside>
+
+    <main>
+      <section>
+        <h2><span class="l-id">Profil</span><span class="l-en">Profile</span></h2>
+        <p class="lead"><span class="l-id">Lahir di Samarinda, menempuh S1 Bahasa Inggris dan S2 Pendidikan Bahasa Inggris di Universitas Mulawarman, lalu menyelesaikan program doktor di Universitas Negeri Yogyakarta pada Maret 2024. Sejak 2014 mengajar sebagai dosen tetap di Program Studi Pendidikan Bahasa Inggris UWGM, kini memimpin Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM) UWGM, dan rutin menjadi narasumber penulisan artikel ilmiah, manajemen referensi, serta pengelolaan jurnal.</span><span class="l-en">Born in Samarinda, he earned his bachelor’s degree in English and his master’s degree in English Language Education from Universitas Mulawarman, and completed his doctorate at Universitas Negeri Yogyakarta in March 2024. He has been a permanent lecturer in the English Education Study Program at UWGM since 2014, now heads the university’s Institute for Research and Community Service (LPPM), and regularly speaks on academic article writing, reference management, and journal management.</span></p>
+      </section>
+
+      <section>
+        <h2><span class="l-id">Dewan Redaksi &amp; Reviewer</span><span class="l-en">Editorial Boards &amp; Reviewing</span> <small><span class="l-id">7 jurnal</span><span class="l-en">7 journals</span></small></h2>
+        <ul class="board">
+          <li><span class="pos">Section Editor</span><a href="https://jurnal.fkip-uwgm.ac.id/index.php/Script/about/editorialTeam" target="_blank" rel="noopener">Script Journal</a><span class="sub">Journal of Linguistic and English Teaching · UWGM</span></li>
+          <li><span class="pos">Associate Editor</span><a href="https://jees.umsida.ac.id/index.php/jees/about/editorialTeam" target="_blank" rel="noopener">JEES</a><span class="sub">Journal of English Educators Society · UMSIDA</span></li>
+          <li><span class="pos">Editor</span><a href="https://e-journal.usd.ac.id/index.php/JOLL/about/editorialTeam" target="_blank" rel="noopener">Journal of Language and Literature (JOLL)</a><span class="sub">Universitas Sanata Dharma</span></li>
+          <li><span class="pos">Assistant Editor</span><a href="https://jurnal.radenfatah.ac.id/index.php/edukasi/about/editorialTeam" target="_blank" rel="noopener">Edukasi</a><span class="sub">Jurnal Pendidikan dan Pengajaran · UIN Raden Fatah</span></li>
+          <li><span class="pos">Reviewer</span><a href="https://journal.uny.ac.id/index.php/ljtp/reviewers" target="_blank" rel="noopener">LingTera</a><span class="sub">Universitas Negeri Yogyakarta</span></li>
+          <li><span class="pos">Reviewer</span><a href="https://online-journal.unja.ac.id/IJoLTE/peerreviewers" target="_blank" rel="noopener">IJoLTE</a><span class="sub">International Journal of Language Teaching and Education · Universitas Jambi</span></li>
+          <li><span class="pos"><span class="l-id">Tim Editorial</span><span class="l-en">Editorial Team</span></span><a href="https://jurnal.unigal.ac.id/jall/about/editorialTeamBio/667552" target="_blank" rel="noopener">JALL</a><span class="sub"><span class="l-id">Jurnal di portal Universitas Galuh</span><span class="l-en">Journal hosted by Universitas Galuh</span></span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="l-id">Pengalaman Kerja</span><span class="l-en">Work Experience</span></h2>
+        <ul class="tl">
+          <li><span class="when"><span class="l-id">Nov 2026</span><span class="l-en">Nov 2026</span></span><div><h3><span class="l-id">Lektor Kepala</span><span class="l-en">Associate Professor (Lektor Kepala)</span></h3><p><span class="l-id">Jabatan akademik, Universitas Widya Gama Mahakam Samarinda</span><span class="l-en">Academic rank, Universitas Widya Gama Mahakam Samarinda</span></p></div></li>
+          <li><span class="when"><span class="l-id">2024 – kini</span><span class="l-en">2024 – present</span></span><div><h3><span class="l-id">Ketua LPPM</span><span class="l-en">Head of LPPM</span></h3><p><span class="l-id">Lembaga Penelitian dan Pengabdian kepada Masyarakat, Universitas Widya Gama Mahakam Samarinda</span><span class="l-en">Institute for Research and Community Service, Universitas Widya Gama Mahakam Samarinda</span></p></div></li>
+          <li><span class="when"><span class="l-id">2014 – kini</span><span class="l-en">2014 – present</span></span><div><h3><span class="l-id">Dosen Tetap</span><span class="l-en">Permanent Lecturer</span></h3><p><span class="l-id">Prodi Pendidikan Bahasa Inggris, FKIP Universitas Widya Gama Mahakam Samarinda</span><span class="l-en">English Education Study Program, Faculty of Teacher Training and Education, Universitas Widya Gama Mahakam Samarinda</span></p></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="l-id">Pendidikan</span><span class="l-en">Education</span></h2>
+        <ul class="tl">
+          <li><span class="when">2024</span><div><h3><span class="l-id">Doktor (Dr.)</span><span class="l-en">Doctorate (Dr.)</span></h3><p><span class="l-id">Universitas Negeri Yogyakarta · lulus Maret 2024</span><span class="l-en">Universitas Negeri Yogyakarta · graduated March 2024</span></p></div></li>
+          <li><span class="when"><span class="l-id">S2</span><span class="l-en">Master’s</span></span><div><h3><span class="l-id">Magister Pendidikan Bahasa Inggris (M.Pd.)</span><span class="l-en">Master of English Language Education (M.Pd.)</span></h3><p>Universitas Mulawarman, Samarinda</p></div></li>
+          <li><span class="when"><span class="l-id">S1</span><span class="l-en">Bachelor’s</span></span><div><h3><span class="l-id">Sarjana Bahasa Inggris (S.Pd.)</span><span class="l-en">Bachelor of English Education (S.Pd.)</span></h3><p>Universitas Mulawarman, Samarinda</p></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="l-id">Narasumber &amp; Kegiatan Ilmiah</span><span class="l-en">Talks &amp; Academic Activities</span> <small>2022 – 2026</small></h2>
+        <ul class="act">
+          <li><time><span class="l-id">5–7 Mei 2026</span><span class="l-en">5–7 May 2026</span></time><div><span class="tag"><span class="l-id">Peserta</span><span class="l-en">Participant</span></span><h3><a href="https://lppm.uwgm.ac.id/penguatan-tata-kelola-penelitian-berbasis-etik-melalui-pelatihan-edl-gcrp-dan-digitepp/" target="_blank" rel="noopener"><span class="l-id">Pelatihan Etik Dasar &amp; Lanjut, GCRP, dan DigiTEPP</span><span class="l-en">Basic &amp; Advanced Research Ethics, GCRP, and DigiTEPP Training</span></a></h3><p><span class="l-id">KEPPIN · daring · mewakili LPPM UWGM</span><span class="l-en">KEPPIN · online · representing LPPM UWGM</span></p></div></li>
+          <li><time>24 Jan 2026</time><div><span class="tag"><span class="l-id">Tuan rumah</span><span class="l-en">Host</span></span><h3><a href="https://lppm.uwgm.ac.id/lppm-uwgm-bekerja-sama-dengan-rji-gelar-workshop-substansi-artikel-ilmiah/" target="_blank" rel="noopener"><span class="l-id">Workshop Substansi Artikel Ilmiah</span><span class="l-en">Workshop on Scientific Article Substance</span></a></h3><p><span class="l-id">LPPM UWGM bersama Relawan Jurnal Indonesia · Gedung Serbaguna UWGM</span><span class="l-en">LPPM UWGM with Relawan Jurnal Indonesia · UWGM Multipurpose Hall</span></p></div></li>
+          <li><time>25 Jan 2025</time><div><span class="tag key"><span class="l-id">Narasumber</span><span class="l-en">Speaker</span></span><h3><a href="https://lppm.uwgm.ac.id/international-webinar-on-enhancing-technological-literacy-in-education-adapting-to-rapid-technological-advancements/" target="_blank" rel="noopener">International Webinar on Enhancing Technological Literacy in Education</a></h3><p><span class="l-id">LPPM UWGM bersama PBI Universitas Siliwangi · 756 peserta dari berbagai negara</span><span class="l-en">LPPM UWGM with the English Education Dept., Universitas Siliwangi · 756 participants from many countries</span></p></div></li>
+          <li><time><span class="l-id">Okt 2024</span><span class="l-en">Oct 2024</span></time><div><span class="tag"><span class="l-id">Sambutan</span><span class="l-en">Opening remarks</span></span><h3><a href="https://lppm.uwgm.ac.id/sosialisasi-penelitian-pkm-dan-hki/" target="_blank" rel="noopener"><span class="l-id">Sosialisasi Penelitian, PkM, dan HKI</span><span class="l-en">Briefing on Research, Community Service, and Intellectual Property</span></a></h3><p><span class="l-id">LPPM UWGM · 51 dosen tetap</span><span class="l-en">LPPM UWGM · 51 permanent lecturers</span></p></div></li>
+          <li><time>13 Jun 2024</time><div><span class="tag key"><span class="l-id">Narasumber</span><span class="l-en">Speaker</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/mendeley-fahum-uwgm" target="_blank" rel="noopener"><span class="l-id">Bimtek Mendeley &amp; Penulisan Artikel Jurnal</span><span class="l-en">Technical Training on Mendeley &amp; Journal Article Writing</span></a></h3><p><span class="l-id">Prodi Ilmu Hukum UWGM · ±40 mahasiswa tingkat akhir</span><span class="l-en">Law Study Program, UWGM · about 40 final-year students</span></p></div></li>
+          <li><time>10 Jun 2024</time><div><span class="tag key"><span class="l-id">Narasumber</span><span class="l-en">Speaker</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/transformasi-tugas-akhir-ke-artikel" target="_blank" rel="noopener">Convert Thesis into Manuscript: Journal Editor Perspective</a></h3><p>Poltekkes Kemenkes Malang · webinar</p></div></li>
+          <li><time>15 Jan 2024</time><div><span class="tag"><span class="l-id">Pemateri</span><span class="l-en">Presenter</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/mendeley-pbi-uwgm" target="_blank" rel="noopener"><span class="l-id">Workshop Mendeley Reference Manager</span><span class="l-en">Mendeley Reference Manager Workshop</span></a></h3><p><span class="l-id">Prodi Pendidikan Bahasa Inggris UWGM</span><span class="l-en">English Education Study Program, UWGM</span></p></div></li>
+          <li><time><span class="l-id">Des 2023</span><span class="l-en">Dec 2023</span></time><div><span class="tag key"><span class="l-id">Narasumber utama</span><span class="l-en">Keynote speaker</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/worskhop-poltekkes-kemenkes-yogyakarta" target="_blank" rel="noopener"><span class="l-id">Penulisan Artikel Ilmiah untuk Pemula &amp; Pemanfaatan AI</span><span class="l-en">Scientific Article Writing for Beginners &amp; Using AI as a Writing Aid</span></a></h3><p><span class="l-id">Dosen Kebidanan Poltekkes Kemenkes Yogyakarta · Yogyakarta</span><span class="l-en">Midwifery lecturers, Poltekkes Kemenkes Yogyakarta · Yogyakarta</span></p></div></li>
+          <li><time>11 Sep 2023</time><div><span class="tag key"><span class="l-id">Pemateri</span><span class="l-en">Presenter</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/kuliah-umum-pkkmb-fisipol-uwgm-2023" target="_blank" rel="noopener"><span class="l-id">Transformasi Literasi Digital Publikasi Ilmiah</span><span class="l-en">Transforming Digital Literacy in Scholarly Publication</span></a></h3><p><span class="l-id">Kuliah Umum PKKMB FISIPOL UWGM · mahasiswa baru</span><span class="l-en">Public lecture, FISIPOL UWGM orientation · new students</span></p></div></li>
+          <li><time><span class="l-id">22 Mei 2023</span><span class="l-en">22 May 2023</span></time><div><span class="tag"><span class="l-id">Penyelenggara</span><span class="l-en">Organizer</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/cviolin-pbi-uinsi" target="_blank" rel="noopener"><span class="l-id">CVIOLIN: Model Pembelajaran Membaca Kritis Virtual</span><span class="l-en">CVIOLIN: A Collaborative Virtual Learning Model for Critical Reading</span></a></h3><p><span class="l-id">Mahasiswa UINSI Samarinda · Zoom</span><span class="l-en">Students of UINSI Samarinda · Zoom</span></p></div></li>
+          <li><time><span class="l-id">16 Mei 2023</span><span class="l-en">16 May 2023</span></time><div><span class="tag"><span class="l-id">Workshop</span><span class="l-en">Workshop</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/workshop-register-dan-submit-inquest-journal-ipb-uwgm" target="_blank" rel="noopener"><span class="l-id">Register &amp; Submit Artikel di Inquest Journal</span><span class="l-en">Registering &amp; Submitting Articles to Inquest Journal</span></a></h3><p><span class="l-id">Mahasiswa tingkat akhir PBI FKIP UWGM · Zoom</span><span class="l-en">Final-year English Education students, FKIP UWGM · Zoom</span></p></div></li>
+          <li><time>—</time><div><span class="tag"><span class="l-id">Workshop</span><span class="l-en">Workshop</span></span><h3><a href="https://sites.google.com/uwgm.ac.id/dedirahmannur/my-event-and-agenda/optimalisasi-jurnal-sinta-di-arjuna" target="_blank" rel="noopener"><span class="l-id">Optimalisasi Jurnal SINTA melalui ARJUNA</span><span class="l-en">Optimizing SINTA Journals through ARJUNA</span></a></h3><p><span class="l-id">Tanggal belum tercantum</span><span class="l-en">Date not listed</span></p></div></li>
+          <li><time>2022</time><div><span class="tag"><span class="l-id">Materi publik</span><span class="l-en">Public material</span></span><h3><a href="https://zenodo.org/records/6548976" target="_blank" rel="noopener">Prepare for Journal Accreditation</a></h3><p><span class="l-id">Presentasi di Zenodo, bersama</span><span class="l-en">Presentation on Zenodo, with</span> <a href="https://zenodo.org/records/6555466" target="_blank" rel="noopener">Journal Circle</a> <span class="l-id">dan</span><span class="l-en">and</span> <a href="https://zenodo.org/records/6580147" target="_blank" rel="noopener">The Circle of Publication</a></p></div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="l-id">Publikasi</span><span class="l-en">Publications</span></h2>
+        <ul class="pubs" id="pubs"></ul>
+        <p class="note" style="margin:4px 0 18px"><span class="l-id">Publikasi pilihan. Daftar lengkap ada di profil berikut.</span><span class="l-en">Selected publications. The complete record is on the profiles below.</span></p>
+        <ul class="profiles">
+          <li><a href="https://scholar.google.co.id/citations?user=9-sKIB8AAAAJ&amp;hl=en" target="_blank" rel="noopener"><span class="pname">Google Scholar</span><span class="pid">9-sKIB8AAAAJ</span><span class="pgo"><span class="l-id">Lihat publikasi →</span><span class="l-en">View publications →</span></span></a></li>
+          <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57209175922" target="_blank" rel="noopener"><span class="pname">Scopus</span><span class="pid">Author ID 57209175922</span><span class="pgo"><span class="l-id">Lihat publikasi →</span><span class="l-en">View publications →</span></span></a></li>
+          <li><a href="https://sinta.kemdiktisaintek.go.id/authors/profile/212077" target="_blank" rel="noopener"><span class="pname">SINTA</span><span class="pid">ID 212077</span><span class="pgo"><span class="l-id">Lihat publikasi →</span><span class="l-en">View publications →</span></span></a></li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="foot">
+    <span>Dr. Dedi Rahman Nur, S.Pd., M.Pd. · Universitas Widya Gama Mahakam Samarinda</span>
+    <span><span class="l-id">Diperbarui November 2026</span><span class="l-en">Updated November 2026</span></span>
+  </footer>
+</div>
+
+<script src="assets/data.js"></script>
+<script>
+(function(){
+  var D=window.PORTFOLIO||{}, el=document.getElementById('pubs'); if(!el) return;
+  function e(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  el.innerHTML=(D.publications||[]).map(function(p){
+    var t=p.url?'<a href="'+e(p.url)+'" target="_blank" rel="noopener"><b>'+e(p.title)+'</b></a>':'<b>'+e(p.title)+'</b>';
+    var r=p.role||{};
+    return '<li><span class="yr">'+e(p.year)+'</span><span>'+e(p.authors)+' ('+e(p.year)+'). '+t+'. <i>'+e(p.venue)+'</i>. <span class="l-id">'+e(r.id)+'</span><span class="l-en">'+e(r.en)+'</span></span></li>';
+  }).join('');
+})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement, bId=document.getElementById('btnId'), bEn=document.getElementById('btnEn');
+  function setLang(l, save){
+    root.setAttribute('data-lang', l);
+    root.setAttribute('lang', l);
+    bId.setAttribute('aria-pressed', l==='id');
+    bEn.setAttribute('aria-pressed', l==='en');
+    if(save){ try{ localStorage.setItem('drn-lang', l); }catch(e){} }
+  }
+  var start='id', h=(location.hash||'').replace('#','').toLowerCase();
+  if(h==='en'||h==='id'){ start=h; }
+  else { try{ var v=localStorage.getItem('drn-lang'); if(v==='en'||v==='id') start=v; }catch(e){} }
+  setLang(start,false);
+  bId.addEventListener('click',function(){setLang('id',true)});
+  bEn.addEventListener('click',function(){setLang('en',true)});
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var btn=this, en=root.getAttribute('data-lang')==='en', txt=document.getElementById('mail').textContent;
+    var orig=btn.innerHTML;
+    function done(){ btn.textContent=en?'Copied':'Tersalin'; setTimeout(function(){btn.innerHTML=orig},1600); }
+    function fallback(){ var r=document.createRange(); r.selectNodeContents(document.getElementById('mail')); var s=getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent=en?'Text selected':'Teks dipilih'; setTimeout(function(){btn.innerHTML=orig},2000); }
+    try{ navigator.clipboard.writeText(txt).then(done,fallback); }catch(e){ fallback(); }
+  });
+})();
+</script>
+
+</body>
+</html>
