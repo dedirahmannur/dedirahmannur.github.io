@@ -44,7 +44,9 @@ h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:
 
 /* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.me{display:block;width:96px;height:120px;object-fit:cover;object-position:center top;border-radius:6px;margin-bottom:22px;border:1px solid var(--rule)}
+.me{display:block;width:150px;height:auto;aspect-ratio:544/821;object-fit:cover;object-position:center top;border-radius:8px;border:1px solid var(--rule);flex:none}
+.who{display:flex;gap:clamp(18px,2.5vw,32px);align-items:flex-end}
+@media(max-width:600px){.me{width:104px}.who{gap:16px}}
 .hero h1{font-size:clamp(40px,5.4vw,64px)}
 .hero h1 small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:17px;letter-spacing:0;color:var(--muted);margin-top:10px}
 .role{margin:22px 0 0;font-size:18px;max-width:34em}
@@ -164,8 +166,8 @@ table{font-size:13.5px}
 <header class="band hero" id="top">
   <div class="wrap">
     <div>
-      <img class="me" src="assets/photo.jpg" alt="Dr. Dedi Rahman Nur" width="96" height="120">
-      <h1>Dr. Dedi Rahman Nur<small>S.Pd., M.Pd. · Lektor Kepala / Associate Professor</small></h1>
+      <div class="who"><img class="me" src="assets/photo.jpg" alt="Dr. Dedi Rahman Nur" width="544" height="821">
+      <h1>Dr. Dedi Rahman Nur<small>S.Pd., M.Pd. · Lektor Kepala / Associate Professor</small></h1></div>
       <p class="role"><span class="id">Dosen Pendidikan Bahasa Inggris dan Ketua LPPM Universitas Widya Gama Mahakam Samarinda. Meneliti cara mengajarkan <mark>membaca kritis</mark> kepada mahasiswa EFL melalui model CVIOLIN.</span><span class="en">English Education lecturer and Head of the Institute for Research and Community Service at Universitas Widya Gama Mahakam Samarinda. He studies how to teach <mark>critical reading</mark> to EFL university students through the CVIOLIN model.</span></p>
       <ul class="facts">
         <li><b>2014</b><span class="id">dosen tetap UWGM</span><span class="en">permanent lecturer at UWGM</span></li>
