@@ -4,370 +4,552 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dedi Rahman Nur</title>
-<meta name="description" content="Portofolio akademik Dr. Dedi Rahman Nur, S.Pd., M.Pd. — critical reading in EFL higher education. Universitas Widya Gama Mahakam Samarinda.">
+<meta name="description" content="Profil akademik Dr. Dedi Rahman Nur, S.Pd., M.Pd. — membaca kritis (critical reading) dalam pendidikan bahasa Inggris, Universitas Widya Gama Mahakam Samarinda.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 <style>
-/* VOICE  formal, calm academic portfolio for reviewers, partners and promotion panels
-   IDEA   a well-read journal page: gold highlighter and blue pen notes mark what matters
-   PICTURE an annotated page in the hero, its six margin notes are the six CVIOLIN stages
-   COLOUR white ground, navy blue for structure and bands, gold as the one accent
-   TYPE   Source Serif 4 for titles, Inter for text
-   LAYOUT laptop: name and focus left, annotated page right; phone: name, page, then links */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0b1424);--panel:light-dark(#f1f4fa,#101c31);--ink:light-dark(#0f1b33,#eaeef6);
---muted:light-dark(#4d5873,#a9b4c8);--rule:light-dark(#d9dfeb,#233251);--pen:light-dark(#163d8f,#9dbbf5);
---navy:light-dark(#0f2a5c,#0f2a5c);--hl:light-dark(#d9ab2e,#d9ab2e);--hlsoft:light-dark(#f6e8bf,#4a3a12);--gold:light-dark(#b8861b,#e5bd57)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE  formal academic profile in navy and gold, like a university's official faculty page
+   IDEA   an academic dossier: navy cover, gold-framed portrait, gold rules marking each section
+   PICTURE the gold-framed portrait in the hero, with the CVIOLIN six-stage cards as the research picture
+   COLOUR navy #0B192C / #0F2544 dominant, gold #D4AF37 accent, ivory #F8FAFC ground
+   TYPE   Playfair Display for headings, Plus Jakarta Sans for text
+   LAYOUT laptop: identity left, portrait right, stats card overlapping; phone: stacked, portrait after name */
+:root{color-scheme:light;--n950:#07111F;--n900:#0B192C;--n800:#0F2544;--n700:#1E3E62;--n600:#2B527E;
+--g300:#F3E5AB;--g400:#E5C158;--g500:#D4AF37;--g600:#C59B27;--g700:#9E7B1C;--ivory:#F8FAFC;
+--ink:#1e293b;--muted:#5b6678;--rule:#e2e8f0}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:var(--pen);text-underline-offset:3px;text-decoration-thickness:1px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--pen);outline-offset:2px;border-radius:3px}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--n700)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--g500);outline-offset:2px}
+h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;margin:0;line-height:1.15;text-wrap:balance}
 :root[data-lang=en] .id,:root:not([data-lang=en]) .en{display:none}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
-.band{padding-block:clamp(40px,6vw,88px)}
-.alt{background:var(--panel)}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.kick{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--g600)}
+.dark .kick{color:var(--g400)}
+.ttl{font-size:clamp(30px,3.6vw,42px);color:var(--n900);margin-top:6px}
+.dark .ttl{color:#fff}
+.bar{width:80px;height:4px;background:var(--g500);border-radius:4px;margin-top:16px}
+.center{text-align:center;max-width:760px;margin:0 auto 48px}.center .bar{margin-inline:auto}
+.lead{color:var(--muted);margin:16px 0 0}
+.dark .lead{color:#cbd5e1}
+.ico{width:20px;height:20px;flex:none}
 
-/* navigation */
-.nav{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:3px solid var(--hl)}
-.nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
-.brand{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:18px;color:#fff;text-decoration:none;margin-right:auto}
-.links{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14.5px}
-.links a{color:#c9d4ea;text-decoration:none;padding:8px 0}
-.links a:hover{color:#f3d27a}
-.lang{display:inline-flex;border:1px solid #3a5389;border-radius:999px;padding:3px}
-.lang button{font:600 13px Inter,sans-serif;border:0;background:none;color:#c9d4ea;min-width:44px;min-height:34px;border-radius:999px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--hl);color:#0f1b33}
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,25,44,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,175,55,.25)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.mono{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--g400),var(--g600));color:var(--n900);display:grid;place-items:center;font:700 17px "Playfair Display",serif;flex:none}
+.bn{color:#fff;font:700 17px "Playfair Display",serif;line-height:1.2}
+.bs{color:var(--g400);font-size:12px;font-weight:600}
+.links{display:flex;gap:22px}
+.links a{color:#e2e8f0;text-decoration:none;font-size:14.5px;font-weight:500}
+.links a:hover{color:var(--g400)}
+.acts{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;border:1px solid rgba(212,175,55,.4);border-radius:10px;padding:3px}
+.lang button{border:0;background:none;color:#e2e8f0;font:700 13px "Plus Jakarta Sans",sans-serif;min-width:42px;min-height:36px;border-radius:7px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--g500);color:var(--n950)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font:700 14px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;border:0}
+.btn-gold{background:linear-gradient(90deg,var(--g500),var(--g600));color:var(--n950);box-shadow:0 10px 30px -10px rgba(212,175,55,.5)}
+.btn-gold:hover{background:linear-gradient(90deg,var(--g400),var(--g500))}
+.btn-navy{background:var(--n900);color:var(--g400);border:1px solid rgba(212,175,55,.4)}
 
-/* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.me{display:block;width:150px;height:auto;aspect-ratio:544/821;object-fit:cover;object-position:center top;border-radius:8px;border:1px solid var(--rule);flex:none}
-.who{display:flex;gap:clamp(18px,2.5vw,32px);align-items:flex-end}
-@media(max-width:600px){.me{width:104px}.who{gap:16px}}
-.hero h1{font-size:clamp(40px,5.4vw,64px)}
-.hero h1 small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:17px;letter-spacing:0;color:var(--muted);margin-top:10px}
-.role{margin:22px 0 0;font-size:18px;max-width:34em}
-.role mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 2px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0;padding:0;list-style:none}
-.facts li{border-top:3px solid var(--hl);padding-top:10px}
-.facts b{display:block;color:var(--pen);font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,3vw,34px);line-height:1.1}
-.facts span{font-size:14px;color:var(--muted)}
-.ids{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0;padding:0;list-style:none}
-.ids a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;font-size:14px;color:var(--ink);text-decoration:none;background:var(--bg)}
-.ids a:hover{border-color:var(--pen);color:var(--pen)}
-.fig{position:relative;min-height:440px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{background-color:var(--n900);color:#fff;position:relative;overflow:hidden;padding:clamp(56px,7vw,96px) 0 clamp(104px,10vw,140px);background-image:radial-gradient(rgba(212,175,55,.14) 1px,transparent 1px);background-size:28px 28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:var(--n800);border:1px solid rgba(212,175,55,.45);color:var(--g400);font-size:13.5px;font-weight:600}
+.hero h1{font-size:clamp(38px,5vw,62px);margin-top:22px;letter-spacing:-.01em}
+.hero h1 span{color:var(--g500)}
+.aff{margin:14px 0 0;font-size:17px}
+.aff b{display:block;color:#fff;font-weight:600}
+.aff i{font-style:normal;color:var(--g300)}
+.bio{color:#cbd5e1;margin:18px 0 0;max-width:40em}
+.lab{font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--g400);margin:26px 0 10px}
+.tags,.ids{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:7px 14px;border-radius:9px;background:var(--n800);border:1px solid var(--n600);font-size:13.5px;color:#e2e8f0}
+.ids a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:9px;background:rgba(15,37,68,.85);border:1px solid rgba(212,175,55,.35);color:#e2e8f0;text-decoration:none;font-size:13.5px;font-weight:500}
+.ids a:hover{background:var(--g500);color:var(--n950)}
+.frame{position:relative;width:min(100%,380px);margin:0 auto}
+.frame::before,.frame::after{content:"";position:absolute;inset:-12px;border-radius:18px;border:2px solid rgba(212,175,55,.45);transform:rotate(3deg)}
+.frame::after{border:1px solid rgba(229,193,88,.25);transform:rotate(-2deg)}
+.portrait{position:relative;z-index:1;border-radius:16px;overflow:hidden;border:2px solid var(--g500);background:var(--n800);box-shadow:0 25px 50px -12px rgba(0,0,0,.5)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+.cap{position:absolute;inset:auto 0 0 0;padding:64px 22px 20px;background:linear-gradient(to top,var(--n950),rgba(11,25,44,.9) 55%,transparent)}
+.cap small{display:block;color:var(--g400);font-size:12px;font-weight:700;letter-spacing:.05em}
+.cap b{font:600 16px "Playfair Display",serif;color:#fff}
 
-/* sections */
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px);margin-bottom:32px;align-items:end}
-.head h2{font-size:clamp(32px,3.6vw,44px);color:var(--pen)}
-.head p{margin:0;color:var(--muted);max-width:44em}
-.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--rule);counter-reset:s}
-.stages div{padding:20px 22px 22px 0;border-bottom:1px solid var(--rule)}
-.stages div:not(:nth-child(3n+1)){padding-left:22px;border-left:1px solid var(--rule)}
-.stages h3{font-size:21px;display:flex;gap:10px;align-items:baseline}
-.stages h3::before{counter-increment:s;content:counter(s);font:600 14px Inter,sans-serif;color:var(--ink);background:var(--hl);border-radius:50%;width:26px;height:26px;display:inline-grid;place-items:center;flex:none}
-.stages p{margin:8px 0 0;color:var(--muted);font-size:15px}
-.stages .src{font-size:13.5px;color:var(--pen);margin-top:10px}
-.basis{margin:24px 0 0;font-size:15px;max-width:72em;padding:16px 18px;background:var(--bg);border-left:3px solid var(--hl)}
-.sub{font-size:clamp(24px,2.6vw,30px);margin:44px 0 10px}
-.lede{margin:0 0 22px;max-width:72em}
-.collab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
-.cap{font-weight:600;margin:0 0 10px;font-size:15px}
-.crit,.flow{margin:0;padding:0;list-style:none;counter-reset:f}
-.crit li,.flow li{padding:12px 0;border-top:1px solid var(--rule);font-size:15px;color:var(--muted)}
-.crit b,.flow b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.stats{position:relative;z-index:2;margin-top:-64px}
+.statcard{background:#fff;border-radius:18px;border:1px solid var(--rule);box-shadow:0 20px 40px -15px rgba(11,25,44,.12);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.stat{text-align:center}
+.si{width:44px;height:44px;border-radius:12px;background:var(--n900);color:var(--g400);display:inline-grid;place-items:center;margin-bottom:10px;flex:none}
+.sv{font:700 clamp(28px,3vw,38px)/1 "Playfair Display",serif;color:var(--n900)}
+.sl{font-size:14px;font-weight:600;margin-top:6px}
+.ss{font-size:12.5px;color:var(--muted)}
+
+.about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);align-items:start}
+.about p{color:var(--muted)}
+.hl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.hlc{display:flex;gap:12px;align-items:flex-start;padding:16px;border-radius:14px;background:#fff;border:1px solid var(--rule)}
+.hlc .si{margin:0;width:40px;height:40px;border-radius:10px}
+.hlc h4{font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--n900)}
+.hlc p{margin:2px 0 0;font-size:13px}
+.panel{background:#fff;border-radius:18px;border:1px solid var(--rule);box-shadow:0 20px 40px -15px rgba(11,25,44,.08);padding:clamp(22px,3vw,34px)}
+.panel h3{font-size:24px;color:var(--n900);display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.panel h3 svg{color:var(--g600)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:rgba(212,175,55,.45)}
+.tl li{position:relative;padding:0 0 20px 34px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--n800);border:4px solid #fff;box-shadow:0 0 0 1px var(--rule)}
+.tl li.on::before{background:var(--g500)}
+.tl .yr{font-size:12.5px;font-weight:700;color:var(--g600);letter-spacing:.04em}
+.tl h4{font:700 16.5px "Plus Jakarta Sans",sans-serif;color:var(--n900);margin-top:2px}
+.tl p{margin:2px 0 0;font-size:14px;color:var(--n700)}
+.tl em{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.stage{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:20px;border-top:4px solid var(--g500)}
+.stage h4{font-size:20px;color:var(--n900);display:flex;gap:10px;align-items:center}
+.stage h4::before{counter-increment:s;content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--n900);color:var(--g400);font:700 14px "Plus Jakarta Sans",sans-serif;display:inline-grid;place-items:center;flex:none}
+.stage p{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+.stage .src{color:var(--n700);font-size:13px;font-weight:600;margin-top:10px}
+.basis{margin:22px 0 0;padding:18px 22px;border-radius:14px;background:var(--n900);color:#cbd5e1;font-size:14.5px;border-left:4px solid var(--g500)}
+.basis b{color:var(--g400)}
+.basis i{color:#fff}
+.collab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.collab h3{font-size:20px}
+.crit,.flow{list-style:none;margin:0;padding:0;counter-reset:f}
+.crit li,.flow li{padding:12px 0;border-top:1px solid var(--rule);font-size:14.5px;color:var(--muted)}
+.crit li:first-child,.flow li:first-child{border-top:0;padding-top:0}
+.crit b,.flow b{display:block;color:var(--n900);font-size:15.5px}
 .flow li{position:relative;padding-left:44px}
-.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#f3d27a;font-weight:600;font-size:14px;display:grid;place-items:center}
-.statement{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:36px}
-.statement p{margin:0 0 14px}
+.flow li::before{counter-increment:f;content:counter(f);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--g500);color:var(--n950);font-weight:700;font-size:14px;display:grid;place-items:center}
+.flow li:first-child::before{top:0}
+.small{margin:12px 0 0;font-size:13px;color:var(--muted)}
 
-/* publications */
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.tools button{font:500 14px Inter,sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}
-.tools button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.pubs{list-style:none;margin:0;padding:0}
-.pubs li{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,.55fr);gap:20px;padding:20px 0;border-top:1px solid var(--rule)}
-.yr{font-family:"Source Serif 4",Georgia,serif;font-size:24px;line-height:1.2;color:var(--gold)}
-.pubs h3{font-size:19px;line-height:1.3}
-.pubs h3 a{color:var(--ink);text-decoration:none}
-.pubs h3 a:hover{color:var(--pen);text-decoration:underline}
-.meta{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
-.note{font-size:14.5px;margin:0;padding-left:14px;border-left:3px solid var(--hl)}
-.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--hlsoft);color:var(--ink);margin-top:8px}
+.dark{background:var(--n900);color:#fff}
+.pubhead{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end;margin-bottom:36px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.pills{display:inline-flex;flex-wrap:wrap;gap:6px;background:var(--n800);padding:6px;border-radius:12px;border:1px solid var(--n700)}
+.pills button{border:0;background:none;color:#cbd5e1;font:700 13px "Plus Jakarta Sans",sans-serif;min-height:38px;padding:0 14px;border-radius:8px;cursor:pointer}
+.pills button[aria-pressed=true]{background:var(--g500);color:var(--n950)}
+.yrsel{font:600 15px "Plus Jakarta Sans",sans-serif;min-height:52px;padding:0 14px;border-radius:12px;background:var(--n800);border:1px solid var(--n700);color:#e2e8f0}
+.plist{display:grid;gap:14px}
+.pub{background:rgba(15,37,68,.8);border:1px solid var(--n700);border-radius:16px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.pub:hover{border-color:rgba(212,175,55,.55)}
+.pb{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.y{padding:2px 10px;border-radius:6px;background:var(--g500);color:var(--n950);font-size:12.5px;font-weight:700}
+.t{padding:2px 10px;border-radius:6px;background:var(--n900);border:1px solid rgba(212,175,55,.35);color:var(--g300);font-size:12.5px;font-weight:600}
+.pub h3{font-size:clamp(17px,1.8vw,20px);color:#fff;line-height:1.35}
+.pub h3 a{color:#fff;text-decoration:none}.pub h3 a:hover{color:var(--g400)}
+.pa{margin:6px 0 0;font-size:14px;color:#cbd5e1}
+.pa b{color:var(--g400);font-weight:600}
+.pa i{color:#94a3b8}
+.pn{margin:8px 0 0;font-size:13.5px;color:#94a3b8}
+.pbtn{display:flex;gap:8px;flex-wrap:wrap}
+.pbtn button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:10px;background:var(--n900);border:1px solid var(--n600);color:#e2e8f0;font:600 13px "Plus Jakarta Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.pbtn button:hover{background:var(--g500);border-color:var(--g500);color:var(--n950)}
+.pbtn button+button{color:var(--g400);border-color:rgba(212,175,55,.45)}
+.empty{display:none;text-align:center;padding:40px;border-radius:16px;border:1px solid var(--n700);color:#cbd5e1}
 
-/* cards and tables */
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.book{border-top:3px solid var(--navy);padding-top:14px}
-.book h3{font-size:22px;line-height:1.25;margin-top:6px}
-.book p{margin:8px 0 0;color:var(--muted);font-size:15px}
-.scroll{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{text-align:left;font-weight:600;font-size:13.5px;color:var(--muted);padding:10px 12px 10px 0;border-bottom:2px solid var(--navy)}
-td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
-td a{color:var(--ink)}
-.talks{list-style:none;margin:0;padding:0}
-.talks li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid var(--rule)}
-.talks time{font-size:14px;color:var(--gold);font-weight:600;white-space:nowrap}
-.talks h3{font-size:18px;line-height:1.3}
-.talks p{margin:4px 0 0;font-size:14.5px;color:var(--muted)}
-.roadmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--hl)}
-.roadmap div{padding:16px 18px 0 0}
-.roadmap div+div{padding-left:18px;border-left:1px solid var(--rule)}
-.roadmap b{font-family:"Source Serif 4",Georgia,serif;font-size:26px;color:var(--pen)}
-.roadmap p{margin:6px 0 0;font-size:15px}
-footer{background:var(--navy);color:#fff;border-top:4px solid var(--hl)}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding-block:48px}
-footer h2{font-size:clamp(28px,3vw,38px)}
-footer a{color:#f3d27a}
-footer p{margin:10px 0 0}
-.small{font-size:13.5px;opacity:.75}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:36px}
+.course{background:#fff;border:1px solid var(--rule);border-radius:16px;padding:22px}
+.course:hover{border-color:rgba(212,175,55,.6);box-shadow:0 20px 40px -15px rgba(11,25,44,.1)}
+.chip{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--n900);color:var(--g400);font-size:12.5px;font-weight:700}
+.course h3{font-size:21px;color:var(--n900);margin:12px 0 6px}
+.course p{margin:0;font-size:14.5px;color:var(--muted)}
+.course .tool{margin-top:12px;padding-top:12px;border-top:1px dashed var(--rule);color:var(--n700);font-weight:600;font-size:14px}
+.cta{border-radius:18px;background:linear-gradient(90deg,var(--n900),var(--n800),var(--n900));color:#fff;border:1px solid rgba(212,175,55,.35);padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:minmax(0,2fr) auto;gap:24px;align-items:center}
+.cta h3{font-size:clamp(22px,2.6vw,30px);margin:6px 0 8px}
+.cta p{margin:0;color:#cbd5e1;font-size:15px}
+.cta p span span{color:var(--g300);font-weight:600}
 
-@media(max-width:900px){
+.alt{background:#eef2f7;border-block:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.col{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:24px}
+.col.nv{background:var(--n900);color:#fff;border-color:rgba(212,175,55,.4)}
+.ch{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.col.nv .ch{border-color:var(--n700)}
+.ch .si{margin:0;width:42px;height:42px}
+.col.nv .ch .si{background:var(--g500);color:var(--n950)}
+.ch h3{font-size:21px;color:var(--n900)}
+.col.nv .ch h3{color:#fff}
+.it{border-left:3px solid var(--n700);padding-left:14px;margin-bottom:18px}
+.it:last-child{margin-bottom:0}
+.it.first{border-color:var(--g500)}
+.it>span{font-size:12.5px;font-weight:700;color:var(--g600)}
+.it h4{font:700 14.5px/1.4 "Plus Jakarta Sans",sans-serif;color:var(--n900);margin-top:2px}
+.it h4 a{color:var(--n900)}
+.it p{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.box{padding:13px 14px;border-radius:12px;background:rgba(15,37,68,.85);border:1px solid rgba(212,175,55,.25);margin-bottom:12px}
+.box:last-child{margin-bottom:0}
+.box .row{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
+.box .row b{color:var(--g400);white-space:nowrap}
+.box .row span{padding:1px 8px;border-radius:5px;background:rgba(212,175,55,.2);color:var(--g300);font-size:11.5px;white-space:nowrap}
+.box h4{font:700 14px/1.4 "Plus Jakarta Sans",sans-serif;color:#fff;margin-top:4px}
+.box p{margin:3px 0 0;font-size:12.5px;color:#cbd5e1}
+.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.road div{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:16px;border-top:4px solid var(--n800)}
+.road b{font:700 24px "Playfair Display",serif;color:var(--g600)}
+.road p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,56px)}
+.cinfo{display:grid;gap:16px;margin-top:26px}
+.ci{display:flex;gap:14px;align-items:flex-start}
+.ci .si{margin:0;width:44px;height:44px;background:rgba(11,25,44,.06);color:var(--g600)}
+.ci h4{font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--n900)}
+.ci p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.form{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:clamp(22px,3vw,38px);box-shadow:0 20px 40px -15px rgba(11,25,44,.08)}
+.form h3{font-size:24px;color:var(--n900)}
+.form .note{font-size:14px;color:var(--muted);margin:6px 0 20px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:block;font-size:13px;font-weight:700;color:var(--n900);margin-bottom:6px}
+.form input,.form textarea,.form select{width:100%;font:16px "Plus Jakarta Sans",sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;color:var(--ink);min-height:48px}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--g500);outline:2px solid rgba(212,175,55,.3)}
+.fl{margin-top:16px}
+.msg{margin:14px 0 0;font-size:14px;color:var(--n700);min-height:1.5em}
+
+footer{background:var(--n950);color:#94a3b8;border-top:1px solid rgba(212,175,55,.25)}
+footer .wrap{padding-block:44px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer b{display:block;color:#fff;font:700 18px "Playfair Display",serif}
+footer small{color:var(--g400)}
+footer nav{display:flex;flex-wrap:wrap;gap:18px;font-size:13.5px}
+footer nav a{color:#94a3b8;text-decoration:none}footer nav a:hover{color:var(--g400)}
+.legal{border-top:1px solid var(--n800);font-size:12.5px;color:#64748b}
+.legal .wrap{padding-block:18px}
+
+@media(max-width:1000px){
+.links{display:none}
 .hero .wrap{grid-template-columns:1fr}
-.fig{min-height:380px}
-.head{grid-template-columns:1fr}
-.pubs li{grid-template-columns:60px minmax(0,1fr)}
-.pubs .note{grid-column:2}
-.roadmap{grid-template-columns:repeat(2,minmax(0,1fr))}
-.roadmap div:nth-child(3){padding-left:0;border-left:0}
+.statcard{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about,.contact,.collab,.cols{grid-template-columns:1fr}
+.stages,.road{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:600px){
-.links{display:none}
-.facts{gap:10px}.facts span{font-size:13px}
-.stages,.statement,.grid2,.collab{grid-template-columns:1fr}
-.stages div:not(:nth-child(3n+1)){padding-left:0;border-left:0}
-.pubs li,.talks li{grid-template-columns:1fr;gap:6px}
-.pubs .note{grid-column:auto}
-.roadmap{grid-template-columns:1fr}
-.roadmap div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule);padding-top:14px;margin-top:14px}
-footer .wrap{grid-template-columns:1fr}
-table{font-size:13.5px}
-.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}
-.stack td{border:0;padding:3px 0;display:flex;gap:12px}.stack td::before{content:attr(data-l);flex:0 0 7em;color:var(--muted);font-size:12.5px}
+.nav .wrap{min-height:64px;gap:10px}
+.bs,.acts .btn span{display:none}
+.bn{font-size:15px}
+.statcard{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stat:last-child{grid-column:1/-1}
+.hl,.fg,.courses,.stages,.road{grid-template-columns:1fr}
+.pub,.cta{grid-template-columns:1fr}
+.frame{width:min(100%,240px);order:-1;margin-bottom:12px}
+.cap{padding:36px 14px 12px}.cap b{font-size:14px}
 }
-@media(prefers-reduced-motion:no-preference){.mk{transition:width .9s ease}}
+@media(prefers-reduced-motion:no-preference){.frame::before{transition:transform .5s}.frame:hover::before{transform:rotate(0)}}
 </style>
 </head>
 <body>
-<nav class="nav" aria-label="Navigasi">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10a7 7 0 0 1-14 0M12 17v5"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+</svg>
+
+<header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">Dedi Rahman Nur</a>
-    <div class="links">
+    <a class="brand" href="#beranda"><span class="mono">DR</span><span><span class="bn">Dr. Dedi Rahman Nur</span><br><span class="bs"><span class="id">Pendidikan Bahasa Inggris · Membaca Kritis</span><span class="en">English Education · Critical Reading</span></span></span></a>
+    <nav class="links" aria-label="Navigasi">
+      <a href="#tentang"><span class="id">Tentang</span><span class="en">About</span></a>
       <a href="#riset"><span class="id">Riset</span><span class="en">Research</span></a>
       <a href="#publikasi"><span class="id">Publikasi</span><span class="en">Publications</span></a>
-      <a href="#buku"><span class="id">Buku</span><span class="en">Books</span></a>
       <a href="#pengajaran"><span class="id">Pengajaran</span><span class="en">Teaching</span></a>
-      <a href="#layanan"><span class="id">Layanan</span><span class="en">Service</span></a>
+      <a href="#kegiatan"><span class="id">Kegiatan</span><span class="en">Activities</span></a>
       <a href="#kontak"><span class="id">Kontak</span><span class="en">Contact</span></a>
-      <a href="cv.html">CV</a>
+    </nav>
+    <div class="acts">
+      <div class="lang" role="group" aria-label="Bahasa / Language"><button type="button" id="b-id" aria-pressed="true">ID</button><button type="button" id="b-en" aria-pressed="false">EN</button></div>
+      <a class="btn btn-gold" href="cv.html"><svg class="ico"><use href="#i-file"/></svg><span>CV</span></a>
     </div>
-    <div class="lang" role="group" aria-label="Bahasa / Language">
-      <button type="button" id="b-id" aria-pressed="true">ID</button>
-      <button type="button" id="b-en" aria-pressed="false">EN</button>
-    </div>
-  </div>
-</nav>
-
-<header class="band hero" id="top">
-  <div class="wrap">
-    <div>
-      <div class="who"><img class="me" src="assets/photo.jpg?v=20261128-1712" alt="Dr. Dedi Rahman Nur" width="544" height="821">
-      <h1>Dr. Dedi Rahman Nur<small>S.Pd., M.Pd.</small></h1></div>
-      <p class="role"><span class="id">Dosen Pendidikan Bahasa Inggris dan Ketua LPPM Universitas Widya Gama Mahakam Samarinda. Meneliti cara mengajarkan <mark>membaca kritis</mark> kepada mahasiswa EFL melalui model CVIOLIN (<i>Collaborative Virtual Learning Model</i>).</span><span class="en">English Education lecturer and Head of the Institute for Research and Community Service at Universitas Widya Gama Mahakam Samarinda. He studies how to teach <mark>critical reading</mark> to EFL university students through the CVIOLIN model (<i>Collaborative Virtual Learning Model</i>).</span></p>
-      <ul class="facts">
-        <li><b>2014</b><span class="id">dosen tetap UWGM</span><span class="en">permanent lecturer at UWGM</span></li>
-        <li><b>7</b><span class="id">jurnal sebagai editor dan reviewer</span><span class="en">journals as editor or reviewer</span></li>
-        <li><b>6</b><span class="id">tahap membaca kritis CVIOLIN</span><span class="en">CVIOLIN critical reading stages</span></li>
-      </ul>
-      <ul class="ids" id="ids"></ul>
-    </div>
-    <div class="fig" id="page" role="img" aria-label="Halaman teks yang ditandai stabilo dan catatan pinggir enam tahap membaca kritis"><svg id="pageSvg"></svg></div>
   </div>
 </header>
 
-<section class="band alt" id="riset">
+<section class="hero" id="beranda">
   <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Riset: membaca kritis</span><span class="en">Research: critical reading</span></h2>
-      <p><span class="id">Model CVIOLIN (<i>Collaborative Virtual Learning Model</i>) menyusun pembelajaran membaca kritis dalam enam tahap. Model ini divalidasi ahli (95,96%) dan terbukti efektif dalam kuasi-eksperimen di tiga kampus di Kalimantan Timur.</span><span class="en">CVIOLIN, the <i>Collaborative Virtual Learning Model</i>, organizes critical reading instruction into six stages. It was expert-validated (95.96%) and proved effective in a quasi-experiment at three campuses in East Kalimantan.</span></p>
+    <div>
+      <span class="badge"><svg class="ico" style="width:16px;height:16px"><use href="#i-award"/></svg><span class="id">Dosen Pendidikan Bahasa Inggris · FKIP UWGM</span><span class="en">English Education Lecturer · FKIP UWGM</span></span>
+      <h1>Dr. Dedi Rahman Nur, <span>S.Pd., M.Pd.</span></h1>
+      <p class="aff"><b><span class="id">Program Studi Pendidikan Bahasa Inggris</span><span class="en">English Education Study Program</span></b><i><span class="id">Fakultas Keguruan dan Ilmu Pendidikan — Universitas Widya Gama Mahakam Samarinda</span><span class="en">Faculty of Teacher Training and Education — Universitas Widya Gama Mahakam Samarinda</span></i></p>
+      <p class="bio"><span class="id">Akademisi dan peneliti di bidang membaca kritis (critical reading) untuk mahasiswa EFL. Pengembang model CVIOLIN (<i>Collaborative Virtual Learning Model</i>), editor dan reviewer jurnal ilmiah, serta narasumber penulisan artikel dan pengelolaan jurnal.</span><span class="en">Academic and researcher in critical reading for EFL university students. Developer of the CVIOLIN model (<i>Collaborative Virtual Learning Model</i>), journal editor and reviewer, and speaker on article writing and journal management.</span></p>
+      <p class="lab"><span class="id">BIDANG KEPAKARAN</span><span class="en">RESEARCH INTERESTS</span></p>
+      <ul class="tags"><li>Critical Reading</li><li>English Language Teaching</li><li>Collaborative Virtual Learning</li><li>Technology-Enhanced Learning</li><li><span class="id">Pengelolaan Jurnal &amp; OJS</span><span class="en">Journal Management &amp; OJS</span></li></ul>
+      <p class="lab"><span class="id">INDEKSASI &amp; PROFIL AKADEMIK</span><span class="en">INDEXING &amp; ACADEMIC PROFILES</span></p>
+      <ul class="ids" id="ids"></ul>
+    </div>
+    <div class="frame">
+      <div class="portrait">
+        <img src="assets/photo.jpg?v=20261128-1725" alt="Dr. Dedi Rahman Nur" width="544" height="821">
+        <div class="cap"><small><span class="id">PENGEMBANG MODEL</span><span class="en">MODEL DEVELOPER</span></small><b>CVIOLIN · Critical Reading</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="statcard">
+      <div class="stat"><span class="si"><svg class="ico"><use href="#i-cap"/></svg></span><div class="sv">12</div><div class="sl"><span class="id">Tahun mengajar</span><span class="en">Years teaching</span></div><div class="ss"><span class="id">Dosen tetap sejak 2014</span><span class="en">Permanent lecturer since 2014</span></div></div>
+      <div class="stat"><span class="si"><svg class="ico"><use href="#i-pen"/></svg></span><div class="sv" id="st-pub">0</div><div class="sl"><span class="id">Publikasi pilihan</span><span class="en">Selected publications</span></div><div class="ss">2024–2026</div></div>
+      <div class="stat"><span class="si"><svg class="ico"><use href="#i-book"/></svg></span><div class="sv" id="st-book">0</div><div class="sl"><span class="id">Buku terbit</span><span class="en">Published books</span></div><div class="ss">SINTA</div></div>
+      <div class="stat"><span class="si"><svg class="ico"><use href="#i-users"/></svg></span><div class="sv" id="st-board">0</div><div class="sl"><span class="id">Jurnal</span><span class="en">Journals</span></div><div class="ss">Editor &amp; reviewer</div></div>
+      <div class="stat"><span class="si"><svg class="ico"><use href="#i-mic"/></svg></span><div class="sv">12×</div><div class="sl"><span class="id">Narasumber</span><span class="en">Speaker</span></div><div class="ss">Relawan Jurnal Indonesia</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tentang">
+  <div class="wrap about">
+    <div>
+      <span class="kick"><span class="id">PROFIL &amp; REKAM JEJAK</span><span class="en">PROFILE &amp; TRACK RECORD</span></span>
+      <h2 class="ttl"><span class="id">Membaca kritis sebagai keterampilan berpikir</span><span class="en">Critical reading as a thinking skill</span></h2>
+      <div class="bar"></div>
+      <p><span class="id">Lahir di Samarinda, menempuh S1 dan S2 Pendidikan Bahasa Inggris di Universitas Mulawarman, lalu menyelesaikan program doktor di Universitas Negeri Yogyakarta pada Maret 2024. Disertasinya mengembangkan CVIOLIN, model pembelajaran membaca kritis kolaboratif berbasis lingkungan belajar virtual yang terbukti efektif di tiga kampus di Kalimantan Timur.</span><span class="en">Born in Samarinda, he completed his bachelor's and master's degrees in English Education at Universitas Mulawarman and his doctorate at Universitas Negeri Yogyakarta in March 2024. His dissertation developed CVIOLIN, a collaborative virtual model for critical reading that proved effective at three campuses in East Kalimantan.</span></p>
+      <p><span class="id">Sejak 2014 mengajar di Program Studi Pendidikan Bahasa Inggris UWGM. Ia juga editor dan reviewer di tujuh jurnal, serta rutin menjadi narasumber penulisan artikel ilmiah, manajemen referensi, dan pengelolaan jurnal.</span><span class="en">He has taught in UWGM's English Education Study Program since 2014, serves as editor or reviewer for seven journals, and regularly speaks on article writing, reference management, and journal management.</span></p>
+      <div class="hl">
+        <div class="hlc"><span class="si"><svg class="ico"><use href="#i-award"/></svg></span><div><h4>Relawan Jurnal Indonesia</h4><p><span class="id">Anggota dan Dewan Pengawas</span><span class="en">Member and Supervisory Board</span></p></div></div>
+        <div class="hlc"><span class="si"><svg class="ico"><use href="#i-pen"/></svg></span><div><h4>Editor &amp; reviewer</h4><p><span class="id">7 jurnal nasional dan internasional</span><span class="en">7 national and international journals</span></p></div></div>
+      </div>
+    </div>
+    <div style="display:grid;gap:22px">
+      <div class="panel">
+        <h3><svg class="ico" style="width:24px;height:24px"><use href="#i-cap"/></svg><span class="id">Riwayat Pendidikan</span><span class="en">Education</span></h3>
+        <ul class="tl">
+          <li class="on"><span class="yr">2024</span><h4><span class="id">Doktor (Dr.) Ilmu Pendidikan Bahasa</span><span class="en">Doctorate (Dr.) in Language Education</span></h4><p>Universitas Negeri Yogyakarta</p><em><span class="id">Disertasi:</span><span class="en">Dissertation:</span> "The Development of Critical Reading Instruction with Collaborative Virtual Learning Model"</em></li>
+          <li><span class="yr">S2 · M.Pd.</span><h4><span class="id">Magister Pendidikan Bahasa Inggris</span><span class="en">Master of English Language Education</span></h4><p>Universitas Mulawarman, Samarinda</p></li>
+          <li><span class="yr">S1 · S.Pd.</span><h4><span class="id">Sarjana Pendidikan Bahasa Inggris</span><span class="en">Bachelor of English Education</span></h4><p>Universitas Mulawarman, Samarinda</p></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3><svg class="ico" style="width:24px;height:24px"><use href="#i-users"/></svg><span class="id">Pengalaman Kerja</span><span class="en">Work Experience</span></h3>
+        <ul class="tl">
+          <li class="on"><span class="yr"><span class="id">2024 – KINI</span><span class="en">2024 – PRESENT</span></span><h4><span class="id">Ketua LPPM</span><span class="en">Head of LPPM</span></h4><p><span class="id">Lembaga Penelitian dan Pengabdian kepada Masyarakat, UWGM Samarinda</span><span class="en">Institute for Research and Community Service, UWGM Samarinda</span></p></li>
+          <li><span class="yr"><span class="id">2014 – KINI</span><span class="en">2014 – PRESENT</span></span><h4><span class="id">Dosen Tetap</span><span class="en">Permanent Lecturer</span></h4><p><span class="id">Prodi Pendidikan Bahasa Inggris, FKIP UWGM Samarinda</span><span class="en">English Education Study Program, FKIP UWGM Samarinda</span></p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="riset">
+  <div class="wrap">
+    <div class="center">
+      <span class="kick"><span class="id">FOKUS RISET</span><span class="en">RESEARCH FOCUS</span></span>
+      <h2 class="ttl"><span class="id">Model CVIOLIN: enam tahap membaca kritis</span><span class="en">The CVIOLIN model: six stages of critical reading</span></h2>
+      <div class="bar"></div>
+      <p class="lead"><span class="id">CVIOLIN (<i>Collaborative Virtual Learning Model</i>) divalidasi ahli (95,96%) dan terbukti efektif dalam kuasi-eksperimen di tiga kampus di Kalimantan Timur (t = 20,364; p &lt; 0,05).</span><span class="en">CVIOLIN (<i>Collaborative Virtual Learning Model</i>) was expert-validated (95.96%) and proved effective in a quasi-experiment at three campuses in East Kalimantan (t = 20.364; p &lt; .05).</span></p>
     </div>
     <div class="stages">
-      <div><h3>Comprehension</h3><p><span class="id">Merangkum informasi dan mengenali konsekuensinya.</span><span class="en">Summarizing information and recognizing its consequences.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Preview, click and clunk, get the gist · Klingner &amp; Vaughn (1996)</p></div>
-      <div><h3>Analysis</h3><p><span class="id">Mengenali dan memakai unsur teks untuk memahami.</span><span class="en">Recognizing and using textual elements to aid comprehension.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Wrap up · Klingner &amp; Vaughn (1996)</p></div>
-      <div><h3>Interpretation</h3><p><span class="id">Menafsirkan makna dan mengenali beragam cara membaca.</span><span class="en">Interpreting meaning and recognizing multiple readings.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: In my head · Graham &amp; Wong (1993)</p></div>
-      <div><h3>Evaluation</h3><p><span class="id">Mendeteksi dan menganalisis asumsi diri sendiri dan orang lain.</span><span class="en">Detecting and analyzing one's own and others' assumptions.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Node-link representations · Mochizuki &amp; Tsubakimoto (2021)</p></div>
-      <div><h3>Hidden knowledge</h3><p><span class="id">Mengaitkan pengetahuan disiplin dengan konteks sosial dan kewargaan.</span><span class="en">Relating disciplinary knowledge to social and civic contexts.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Hidden (3H) · Graham &amp; Wong (1993)</p></div>
-      <div><h3>Connection</h3><p><span class="id">Menghubungkan pengalaman pribadi dengan literatur akademik.</span><span class="en">Connecting personal experience with academic literature.</span></p><p class="src"><span class="id">Teknik</span><span class="en">Technique</span>: Significance (CAATS) · Moss &amp; Loh-Hagan (2016)</p></div>
+      <div class="stage"><h4>Comprehension</h4><p><span class="id">Merangkum informasi dan mengenali konsekuensinya.</span><span class="en">Summarizing information and recognizing its consequences.</span></p><p class="src">Preview, click and clunk, get the gist · Klingner &amp; Vaughn (1996)</p></div>
+      <div class="stage"><h4>Analysis</h4><p><span class="id">Mengenali dan memakai unsur teks untuk memahami.</span><span class="en">Recognizing and using textual elements to aid comprehension.</span></p><p class="src">Wrap up · Klingner &amp; Vaughn (1996)</p></div>
+      <div class="stage"><h4>Interpretation</h4><p><span class="id">Menafsirkan makna dan mengenali beragam cara membaca.</span><span class="en">Interpreting meaning and recognizing multiple readings.</span></p><p class="src">In my head · Graham &amp; Wong (1993)</p></div>
+      <div class="stage"><h4>Evaluation</h4><p><span class="id">Mendeteksi dan menganalisis asumsi diri sendiri dan orang lain.</span><span class="en">Detecting and analyzing one's own and others' assumptions.</span></p><p class="src">Node-link representations · Mochizuki &amp; Tsubakimoto (2021)</p></div>
+      <div class="stage"><h4>Hidden knowledge</h4><p><span class="id">Mengaitkan pengetahuan disiplin dengan konteks sosial dan kewargaan.</span><span class="en">Relating disciplinary knowledge to social and civic contexts.</span></p><p class="src">Hidden (3H) · Graham &amp; Wong (1993)</p></div>
+      <div class="stage"><h4>Connection</h4><p><span class="id">Menghubungkan pengalaman pribadi dengan literatur akademik.</span><span class="en">Connecting personal experience with academic literature.</span></p><p class="src">Significance (CAATS) · Moss &amp; Loh-Hagan (2016)</p></div>
     </div>
-    <p class="basis"><span class="id"><b>Dasar teori.</b> Enam tahap mengikuti kategori membaca kritis Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Teknik tiap tahap diadaptasi dari Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996), strategi 3H (Graham &amp; Wong, 1993), node-link representations (Mochizuki &amp; Tsubakimoto, 2021), dan CAATS (Moss &amp; Loh-Hagan, 2016). Landasan pendukung: critical language awareness (Wallace, 1998), literasi kritis Freire (2000), taksonomi Bloom revisi (Anderson &amp; Krathwohl, 2001), dan berpikir kritis (Facione, 2011).</span><span class="en"><b>Theoretical basis.</b> The six stages follow the critical reading categories of Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Stage techniques are adapted from Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996), the 3H strategy (Graham &amp; Wong, 1993), node-link representations (Mochizuki &amp; Tsubakimoto, 2021), and CAATS (Moss &amp; Loh-Hagan, 2016). Supporting foundations: critical language awareness (Wallace, 1998), Freirean critical literacy (Freire, 2000), revised Bloom's taxonomy (Anderson &amp; Krathwohl, 2001), and critical thinking (Facione, 2011).</span></p>
-    <h3 class="sub"><span class="id">Unsur kolaboratif dalam membaca kritis</span><span class="en">Collaborative elements of critical reading</span></h3>
-    <p class="lede"><span class="id">Makna teks tidak dibangun sendirian, tetapi melalui dialog antarpembaca yang menghasilkan beragam tafsiran (Mochizuki &amp; Tsubakimoto, 2021). Landasannya adalah teori sosiokultural Vygotsky (1978): belajar terjadi lewat interaksi dan scaffolding dalam zona perkembangan proksimal.</span><span class="en">Textual meaning is not built alone but through dialogue among readers that yields multiple interpretations (Mochizuki &amp; Tsubakimoto, 2021). The basis is Vygotsky's (1978) sociocultural theory: learning happens through interaction and scaffolding within the zone of proximal development.</span></p>
+    <p class="basis"><span class="id"><b>Dasar teori.</b> Enam tahap mengikuti kategori membaca kritis Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Landasan pendukung: critical language awareness (Wallace, 1998), literasi kritis (Freire, 2000), taksonomi Bloom revisi (Anderson &amp; Krathwohl, 2001), dan berpikir kritis (Facione, 2011).</span><span class="en"><b>Theoretical basis.</b> The six stages follow the critical reading categories of Manarin, Carey, Rathburn, Ryland &amp; Hutchings (2016), <i>Critical Reading in Higher Education: Academic Goals and Social Engagement</i>. Supporting foundations: critical language awareness (Wallace, 1998), critical literacy (Freire, 2000), revised Bloom's taxonomy (Anderson &amp; Krathwohl, 2001), and critical thinking (Facione, 2011).</span></p>
     <div class="collab">
-      <div>
-        <p class="cap"><span class="id">Lima syarat pembelajaran kolaboratif (Laal, 2013)</span><span class="en">Five conditions of collaborative learning (Laal, 2013)</span></p>
+      <div class="panel">
+        <h3><span class="id">Lima syarat kolaborasi (Laal, 2013)</span><span class="en">Five conditions of collaboration (Laal, 2013)</span></h3>
         <ul class="crit">
-          <li><b><span class="id">Saling ketergantungan positif</span><span class="en">Positive interdependence</span></b><span class="id">Anggota saling bergantung dan berbagi tanggung jawab atas tujuan bersama.</span><span class="en">Members rely on one another and share responsibility for a common goal.</span></li>
+          <li><b><span class="id">Saling ketergantungan positif</span><span class="en">Positive interdependence</span></b><span class="id">Anggota saling bergantung dan berbagi tanggung jawab.</span><span class="en">Members rely on one another and share responsibility.</span></li>
           <li><b><span class="id">Interaksi bermakna</span><span class="en">Meaningful interaction</span></b><span class="id">Anggota saling membantu dan mendorong untuk belajar.</span><span class="en">Members help and encourage one another to learn.</span></li>
           <li><b><span class="id">Akuntabilitas individu</span><span class="en">Individual accountability</span></b><span class="id">Setiap anggota bertanggung jawab atas tugasnya.</span><span class="en">Each member is accountable for assigned tasks.</span></li>
-          <li><b><span class="id">Keterampilan sosial</span><span class="en">Social skills</span></b><span class="id">Membangun kepercayaan, kepemimpinan, pengambilan keputusan, dan komunikasi.</span><span class="en">Trust-building, leadership, decision-making, and communication.</span></li>
+          <li><b><span class="id">Keterampilan sosial</span><span class="en">Social skills</span></b><span class="id">Kepercayaan, kepemimpinan, keputusan, dan komunikasi.</span><span class="en">Trust, leadership, decision-making, and communication.</span></li>
           <li><b><span class="id">Evaluasi diri kelompok</span><span class="en">Group self-evaluation</span></b><span class="id">Kelompok menilai sendiri proses kerjanya.</span><span class="en">The group reviews its own process.</span></li>
         </ul>
       </div>
-      <div>
-        <p class="cap"><span class="id">Kolaborasi dalam alur CVIOLIN (LMS Moodle)</span><span class="en">Collaboration in the CVIOLIN flow (Moodle LMS)</span></p>
+      <div class="panel">
+        <h3><span class="id">Kolaborasi dalam alur CVIOLIN</span><span class="en">Collaboration in the CVIOLIN flow</span></h3>
         <ol class="flow">
-          <li><b><span class="id">Membaca bersama dalam kelompok</span><span class="en">Reading together in groups</span></b><span class="id">Kelompok kecil memakai Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) sebelum, saat, dan sesudah membaca teks pro-kontra dan video.</span><span class="en">Small groups use Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) before, during, and after reading pro-con texts and videos.</span></li>
-          <li><b><span class="id">Peta node-link bersama</span><span class="en">Shared node-link maps</span></b><span class="id">Klaim dan bukti dari banyak sumber daring dihubungkan dalam peta konsep untuk ditafsirkan dan dievaluasi.</span><span class="en">Claims and evidence from many online sources are linked in concept maps for interpretation and evaluation.</span></li>
-          <li><b><span class="id">Forum "The Beginning"</span><span class="en">"The Beginning" forum</span></b><span class="id">Mahasiswa mengunggah argumen awal; teman dan dosen memberi umpan balik.</span><span class="en">Students post initial arguments; peers and the lecturer give feedback.</span></li>
-          <li><b><span class="id">Forum "The Final Outlook"</span><span class="en">"The Final Outlook" forum</span></b><span class="id">Mahasiswa merevisi argumen berdasarkan umpan balik, memperkuat atau menambah sumber.</span><span class="en">Students revise their arguments from the feedback, reinforcing or adding sources.</span></li>
+          <li><b><span class="id">Membaca bersama dalam kelompok</span><span class="en">Reading together in groups</span></b><span class="id">Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) pada teks pro-kontra dan video.</span><span class="en">Collaborative Strategic Reading (Klingner &amp; Vaughn, 1996) on pro-con texts and videos.</span></li>
+          <li><b><span class="id">Peta node-link bersama</span><span class="en">Shared node-link maps</span></b><span class="id">Klaim dan bukti dari banyak sumber dihubungkan untuk ditafsirkan dan dievaluasi.</span><span class="en">Claims and evidence from many sources are linked for interpretation and evaluation.</span></li>
+          <li><b><span class="id">Forum "The Beginning"</span><span class="en">"The Beginning" forum</span></b><span class="id">Argumen awal diunggah; teman dan dosen memberi umpan balik.</span><span class="en">Initial arguments are posted; peers and the lecturer give feedback.</span></li>
+          <li><b><span class="id">Forum "The Final Outlook"</span><span class="en">"The Final Outlook" forum</span></b><span class="id">Argumen direvisi dan diperkuat dengan sumber baru.</span><span class="en">Arguments are revised and strengthened with new sources.</span></li>
         </ol>
+        <p class="small"><span class="id">Landasan: teori sosiokultural Vygotsky (1978) dan dialog antarpembaca (Mochizuki &amp; Tsubakimoto, 2021).</span><span class="en">Grounded in Vygotsky's (1978) sociocultural theory and reader dialogue (Mochizuki &amp; Tsubakimoto, 2021).</span></p>
       </div>
     </div>
-    <div class="statement">
+  </div>
+</section>
+
+<section class="sec dark" id="publikasi">
+  <div class="wrap">
+    <div class="pubhead">
       <div>
-        <p><span class="id"><b>Perluasan 2025–2026.</b> Studi lanjutan menguji kebutuhan membaca kritis kolaboratif berbasis mobile, gamifikasi sebagai kesiapan membaca kritis, membaca kritis berita global bagi mahasiswa Hubungan Internasional, keterlibatan multimedia (Triple E), dan LMS asinkron.</span><span class="en"><b>2025–2026 extensions.</b> Follow-up studies examined collaborative mobile critical reading, gamification as critical-reading readiness, critical reading of global news for International Relations students, multimedia engagement (Triple E), and asynchronous LMS delivery.</span></p>
+        <span class="kick"><span class="id">KARYA ILMIAH</span><span class="en">SCHOLARLY WORK</span></span>
+        <h2 class="ttl"><span class="id">Publikasi &amp; buku terpilih</span><span class="en">Selected publications &amp; books</span></h2>
+        <div class="bar"></div>
       </div>
+      <div class="filters">
+        <div class="pills" role="group" aria-label="Kategori / Category">
+          <button type="button" data-c="all" aria-pressed="true"><span class="id">Semua</span><span class="en">All</span></button>
+          <button type="button" data-c="article" aria-pressed="false"><span class="id">Artikel jurnal</span><span class="en">Journal articles</span></button>
+          <button type="button" data-c="book" aria-pressed="false"><span class="id">Buku</span><span class="en">Books</span></button>
+          <button type="button" data-c="dissertation" aria-pressed="false"><span class="id">Disertasi</span><span class="en">Dissertation</span></button>
+        </div>
+        <select class="yrsel" id="yr" aria-label="Tahun / Year"></select>
+      </div>
+    </div>
+    <div class="plist" id="plist"></div>
+    <div class="empty" id="empty"><span class="id">Tidak ada karya untuk filter ini.</span><span class="en">No works match this filter.</span></div>
+    <p class="lead" style="font-size:14px"><span class="id">Daftar lengkap ada di profil Scopus, SINTA, dan Google Scholar.</span><span class="en">The complete record is on the Scopus, SINTA, and Google Scholar profiles.</span> <span id="copied" role="status" style="color:var(--g400);font-weight:600"></span></p>
+  </div>
+</section>
+
+<section class="sec" id="pengajaran">
+  <div class="wrap">
+    <div class="center">
+      <span class="kick"><span class="id">PENDIDIKAN</span><span class="en">EDUCATION</span></span>
+      <h2 class="ttl"><span class="id">Pengajaran &amp; perangkat belajar</span><span class="en">Teaching &amp; learning tools</span></h2>
+      <div class="bar"></div>
+      <p class="lead"><span class="id">Membaca diajarkan sebagai kegiatan berpikir. Teknologi dipakai bila memperdalam tujuan belajar (prinsip Triple E).</span><span class="en">Reading is taught as thinking. Technology is used when it deepens the learning goal (the Triple E principle).</span></p>
+    </div>
+    <div class="courses" id="courses"></div>
+    <div class="cta">
       <div>
-        <p><span class="id"><b>Agenda 2027–2030.</b> Rubrik kinerja membaca kritis (CRPR), studi proses membaca kritis dengan think-aloud, uji CVIOLIN 2.0 di banyak kampus, dan membaca kritis teks buatan AI.</span><span class="en"><b>2027–2030 agenda.</b> A Critical Reading Performance Rubric (CRPR), think-aloud studies of critical reading, multi-site trials of CVIOLIN 2.0, and critical reading of AI-generated texts.</span></p>
+        <span class="kick" style="color:var(--g400)"><span class="id">PELUANG KOLABORASI</span><span class="en">COLLABORATION</span></span>
+        <h3><span class="id">Terbuka untuk riset bersama tentang membaca kritis</span><span class="en">Open to joint research on critical reading</span></h3>
+        <p><span class="id">Topik 2027–2030: <span>rubrik kinerja membaca kritis (CRPR)</span>, <span>studi think-aloud</span>, <span>uji CVIOLIN 2.0 multi-kampus</span>, dan <span>membaca kritis teks buatan AI</span>.</span><span class="en">Topics for 2027–2030: <span>a Critical Reading Performance Rubric (CRPR)</span>, <span>think-aloud studies</span>, <span>multi-site CVIOLIN 2.0 trials</span>, and <span>critical reading of AI-generated texts</span>.</span></p>
+      </div>
+      <a class="btn btn-gold" href="#kontak"><span class="id">Ajukan kolaborasi</span><span class="en">Propose a collaboration</span><svg class="ico" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="kegiatan">
+  <div class="wrap">
+    <div class="center">
+      <span class="kick"><span class="id">KONTRIBUSI</span><span class="en">CONTRIBUTION</span></span>
+      <h2 class="ttl"><span class="id">Pengabdian, dewan redaksi &amp; narasumber</span><span class="en">Community engagement, editorial work &amp; talks</span></h2>
+      <div class="bar"></div>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <div class="ch"><span class="si"><svg class="ico"><use href="#i-heart"/></svg></span><h3><span class="id">Pengabdian</span><span class="en">Engagement</span></h3></div>
+        <div class="it first"><span>2026 · <span class="id">Ketua</span><span class="en">Lead</span></span><h4><span class="id">Komunitas membaca intensif asinkron dengan LMS prototipe</span><span class="en">Asynchronous intensive-reading community with a prototype LMS</span></h4><p><span class="id">Enam modul membaca dan portofolio; dimuat di Abdimas Pedagogi 9(1).</span><span class="en">Six reading modules and portfolios; published in Abdimas Pedagogi 9(1).</span></p></div>
+        <div class="it"><span>2025 · <span class="id">Narasumber</span><span class="en">Speaker</span></span><h4>International Webinar on Enhancing Technological Literacy in Education</h4><p><span class="id">Bersama PBI Universitas Siliwangi · 756 peserta.</span><span class="en">With Universitas Siliwangi · 756 participants.</span></p></div>
+        <div class="it"><span>2023 · <span class="id">Penyelenggara</span><span class="en">Organizer</span></span><h4><span class="id">CVIOLIN untuk mahasiswa UINSI Samarinda</span><span class="en">CVIOLIN for UINSI Samarinda students</span></h4><p><span class="id">Pelatihan model membaca kritis virtual.</span><span class="en">Training on the virtual critical reading model.</span></p></div>
+        <div class="it"><span>2027 · <span class="id">Rencana</span><span class="en">Planned</span></span><h4><span class="id">Pendampingan guru bahasa Inggris SMA dalam membaca kritis</span><span class="en">Coaching secondary English teachers in critical reading</span></h4><p><span class="id">Mitra MGMP Bahasa Inggris SMA Kota Samarinda.</span><span class="en">Partner: Samarinda secondary English teachers' forum.</span></p></div>
+      </div>
+      <div class="col">
+        <div class="ch"><span class="si"><svg class="ico"><use href="#i-book"/></svg></span><h3><span class="id">Dewan redaksi</span><span class="en">Editorial boards</span></h3></div>
+        <div id="boards"></div>
+      </div>
+      <div class="col nv">
+        <div class="ch"><span class="si"><svg class="ico"><use href="#i-mic"/></svg></span><h3><span class="id">Narasumber</span><span class="en">Invited talks</span></h3></div>
+        <div id="talks"></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="band" id="publikasi">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Publikasi pilihan</span><span class="en">Selected publications</span></h2>
-      <p><span class="id">Daftar lengkap ada di profil Scopus, SINTA, dan Google Scholar di atas.</span><span class="en">The complete record is on the Scopus, SINTA, and Google Scholar profiles above.</span></p>
-    </div>
-    <div class="tools" role="group" aria-label="Filter">
-      <button type="button" data-f="all" aria-pressed="true"><span class="id">Semua</span><span class="en">All</span></button>
-      <button type="button" data-f="2026" aria-pressed="false">2026</button>
-      <button type="button" data-f="2025" aria-pressed="false">2025</button>
-      <button type="button" data-f="2024" aria-pressed="false">2024</button>
-    </div>
-    <ul class="pubs" id="pubs"></ul>
-  </div>
-</section>
-
-<section class="band alt" id="buku">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Buku dan produk</span><span class="en">Books and products</span></h2>
-      <p><span class="id">Buku referensi tentang membaca kritis, buku bahasa Inggris, dan perangkat pembelajaran digital yang dikembangkan sendiri.</span><span class="en">Reference books on critical reading, English language books, and self-developed digital learning tools.</span></p>
-    </div>
-    <div class="grid2" id="books"></div>
-    <div class="scroll" style="margin-top:36px">
-      <table class="stack">
-        <thead><tr><th><span class="id">Produk digital</span><span class="en">Digital product</span></th><th><span class="id">Fungsi</span><span class="en">Purpose</span></th></tr></thead>
-        <tbody>
-          <tr><td>LMS Critical Reading</td><td><span class="id">Pembelajaran membaca kritis per tahap CVIOLIN</span><span class="en">Stage-based critical reading lessons</span></td></tr>
-          <tr><td>Jurnal Monitoring LPPM UWGM</td><td><span class="id">Status naskah dan statistik publik jurnal UWGM</span><span class="en">Manuscript status and public journal statistics</span></td></tr>
-          <tr><td>Sistem Persuratan LPPM</td><td><span class="id">Surat tugas dosen dengan tanda tangan QR</span><span class="en">Lecturer assignment letters with QR signatures</span></td></tr>
-          <tr><td>KIPRAH RJI</td><td><span class="id">Pendampingan karier dosen (pilot)</span><span class="en">Lecturer career mentoring (pilot)</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="pengajaran">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Pengajaran</span><span class="en">Teaching</span></h2>
-      <p><span class="id">Membaca diajarkan sebagai kegiatan berpikir. Teknologi dipakai hanya bila memperdalam tujuan belajar.</span><span class="en">Reading is taught as thinking. Technology is used only when it deepens the learning goal.</span></p>
-    </div>
-    <div class="scroll">
-      <table class="stack">
-        <thead><tr><th><span class="id">Mata kuliah</span><span class="en">Course</span></th><th><span class="id">Program</span><span class="en">Program</span></th><th><span class="id">Perangkat</span><span class="en">Tools</span></th></tr></thead>
-        <tbody id="teach"></tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="layanan">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Layanan akademik</span><span class="en">Academic service</span></h2>
-      <p><span class="id">Ketua LPPM UWGM sejak 2024, Dewan Pengawas Relawan Jurnal Indonesia, serta editor dan reviewer di tujuh jurnal.</span><span class="en">Head of LPPM UWGM since 2024, Supervisory Board member of Relawan Jurnal Indonesia, and editor or reviewer for seven journals.</span></p>
-    </div>
-    <div class="grid2">
-      <div class="scroll">
-        <table class="stack">
-          <thead><tr><th><span class="id">Jurnal</span><span class="en">Journal</span></th><th><span class="id">Peran</span><span class="en">Role</span></th></tr></thead>
-          <tbody id="boards"></tbody>
-        </table>
-      </div>
-      <ul class="talks" id="talks"></ul>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="arah">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="id">Arah 2027–2030</span><span class="en">Direction 2027–2030</span></h2>
-      <p><span class="id">Satu program riset tentang membaca kritis, dari alat ukur hingga dampak pada dosen.</span><span class="en">One research program on critical reading, from measurement to impact on lecturers.</span></p>
-    </div>
-    <div class="roadmap">
+    <div class="road">
       <div><b>2027</b><p><span class="id">Kajian sistematis dan validasi rubrik CRPR</span><span class="en">Systematic review and CRPR validation</span></p></div>
-      <div><b>2028</b><p><span class="id">Studi proses think-aloud dan uji CVIOLIN 2.0</span><span class="en">Think-aloud study and CVIOLIN 2.0 trial</span></p></div>
+      <div><b>2028</b><p><span class="id">Studi think-aloud dan uji CVIOLIN 2.0</span><span class="en">Think-aloud study and CVIOLIN 2.0 trial</span></p></div>
       <div><b>2029</b><p><span class="id">Membaca kritis teks AI dan berita global</span><span class="en">Critical reading of AI texts and global news</span></p></div>
       <div><b>2030</b><p><span class="id">Literasi pedagogi digital dosen</span><span class="en">Lecturers' digital pedagogy</span></p></div>
     </div>
   </div>
 </section>
 
-<footer id="kontak">
-  <div class="wrap">
+<section class="sec" id="kontak">
+  <div class="wrap contact">
     <div>
-      <h2><span class="id">Mari berkolaborasi</span><span class="en">Let's collaborate</span></h2>
-      <p><span class="id">Terbuka untuk kolaborasi riset membaca kritis, penulisan bersama, dan pendampingan pengelolaan jurnal.</span><span class="en">Open to collaboration on critical reading research, co-authorship, and journal management mentoring.</span></p>
+      <span class="kick"><span class="id">KORESPONDENSI</span><span class="en">CORRESPONDENCE</span></span>
+      <h2 class="ttl"><span class="id">Kontak akademik</span><span class="en">Academic contact</span></h2>
+      <div class="bar"></div>
+      <p class="lead"><span class="id">Untuk kolaborasi penelitian, undangan narasumber, atau bimbingan akademik, silakan hubungi melalui kanal berikut.</span><span class="en">For research collaboration, speaking invitations, or academic supervision, please use the channels below.</span></p>
+      <div class="cinfo">
+        <div class="ci"><span class="si"><svg class="ico"><use href="#i-mail"/></svg></span><div><h4>Email</h4><p><a href="mailto:dedirahmannur@uwgm.ac.id">dedirahmannur@uwgm.ac.id</a></p></div></div>
+        <div class="ci"><span class="si"><svg class="ico"><use href="#i-pin"/></svg></span><div><h4><span class="id">Alamat</span><span class="en">Address</span></h4><p><span class="id">FKIP Universitas Widya Gama Mahakam, Jl. Wahid Hasyim No. 28, Samarinda 75119</span><span class="en">FKIP, Universitas Widya Gama Mahakam, Jl. Wahid Hasyim No. 28, Samarinda 75119, Indonesia</span></p></div></div>
+        <div class="ci"><span class="si"><svg class="ico"><use href="#i-file"/></svg></span><div><h4>Curriculum Vitae</h4><p><a href="cv.html"><span class="id">Lihat dan cetak CV lengkap</span><span class="en">View and print the full CV</span></a></p></div></div>
+      </div>
     </div>
-    <div>
-      <p><b>Email</b><br><a href="mailto:dedirahmannur@uwgm.ac.id">dedirahmannur@uwgm.ac.id</a></p>
-      <p>LPPM · Universitas Widya Gama Mahakam<br>Jl. Wahid Hasyim No. 28, Samarinda 75119, Indonesia</p>
-      <p><a href="cv.html"><span class="id">Lihat CV lengkap →</span><span class="en">View full CV →</span></a></p>
-      <p class="small"><span class="id">Diperbarui</span><span class="en">Updated</span> <span id="upd"></span></p>
-    </div>
+    <form class="form" id="form" novalidate>
+      <h3><span class="id">Kirim pesan</span><span class="en">Send a message</span></h3>
+      <p class="note"><span class="id">Pesan akan dibuka di aplikasi email Anda, ditujukan ke dedirahmannur@uwgm.ac.id.</span><span class="en">Your message opens in your email app, addressed to dedirahmannur@uwgm.ac.id.</span></p>
+      <div class="fg">
+        <div><label for="f-name"><span class="id">Nama lengkap *</span><span class="en">Full name *</span></label><input id="f-name" autocomplete="name"></div>
+        <div><label for="f-org"><span class="id">Institusi</span><span class="en">Institution</span></label><input id="f-org" autocomplete="organization"></div>
+      </div>
+      <div class="fl"><label for="f-type"><span class="id">Keperluan</span><span class="en">Purpose</span></label>
+        <select id="f-type"><option value="Kolaborasi riset">Kolaborasi riset / Research collaboration</option><option value="Undangan narasumber">Undangan narasumber / Speaking invitation</option><option value="Bimbingan akademik">Bimbingan akademik / Academic supervision</option><option value="Pengelolaan jurnal">Pengelolaan jurnal / Journal management</option></select></div>
+      <div class="fl"><label for="f-msg"><span class="id">Pesan *</span><span class="en">Message *</span></label><textarea id="f-msg" rows="4"></textarea></div>
+      <div class="fl"><button class="btn btn-navy" type="submit"><svg class="ico" style="width:16px;height:16px"><use href="#i-mail"/></svg><span class="id">Buka di aplikasi email</span><span class="en">Open in email app</span></button></div>
+      <p class="msg" id="f-out" role="status"></p>
+    </form>
   </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dr. Dedi Rahman Nur, S.Pd., M.Pd.</b><small><span class="id">Pendidikan Bahasa Inggris · FKIP Universitas Widya Gama Mahakam Samarinda</span><span class="en">English Education · FKIP, Universitas Widya Gama Mahakam Samarinda</span></small></div>
+    <nav aria-label="Footer"><a href="#beranda"><span class="id">Beranda</span><span class="en">Home</span></a><a href="#tentang"><span class="id">Profil</span><span class="en">Profile</span></a><a href="#publikasi"><span class="id">Publikasi</span><span class="en">Publications</span></a><a href="#pengajaran"><span class="id">Pengajaran</span><span class="en">Teaching</span></a><a href="cv.html">CV</a><a href="#kontak"><span class="id">Kontak</span><span class="en">Contact</span></a></nav>
+  </div>
+  <div class="legal"><div class="wrap"><span><span class="id">Diperbarui</span><span class="en">Updated</span> <span id="upd"></span></span></div></div>
 </footer>
 
-<script src="assets/data.js?v=20261128-1712"></script>
+<script src="assets/data.js?v=20261128-1725"></script>
 <script>
 {
   const D = window.PORTFOLIO || {};
   const root = document.documentElement;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  let lang = 'id', filter = 'all';
-  const t = o => o && typeof o === 'object' ? (o[lang] ?? o.id ?? '') : (o ?? '');
+  let lang = 'id', cat = 'all', yr = 'all';
+  const T = o => o && typeof o === 'object' ? (o[lang] ?? o.id ?? '') : (o ?? '');
+
+  const works = [
+    ...(D.publications || []).map(p => ({ ...p, cat: p.type })),
+    ...(D.books || []).map(b => ({ year: b.year, cat: 'book', title: b.title, book: b }))
+  ];
+  const bookAuthors = w => (w.book.kind.en.split('·')[1] || '').trim();
+  const bookPub = w => w.book.status.en.split('·')[0].trim();
+  const apa = w => w.cat === 'book'
+    ? `${bookAuthors(w) || 'Nur, D. R.'} (${w.year}). ${w.title}. ${bookPub(w)}.`
+    : `${w.authors} (${w.year}). ${w.title}. ${w.venue}.${w.url ? ' ' + w.url : ''}`;
+  const bib = w => {
+    const key = 'nur' + w.year + (w.title.split(/\W+/).find(x => x.length > 4) || 'work').toLowerCase();
+    if (w.cat === 'book') return `@book{${key},\n  title={${w.title}},\n  author={${bookAuthors(w)}},\n  publisher={${bookPub(w)}},\n  year={${w.year}}\n}`;
+    const typ = w.cat === 'dissertation' ? 'phdthesis' : 'article', fld = w.cat === 'dissertation' ? 'school' : 'journal';
+    return `@${typ}{${key},\n  title={${w.title}},\n  author={${w.authors}},\n  ${fld}={${w.venue}},\n  year={${w.year}}${w.url ? `,\n  url={${w.url}}` : ''}\n}`;
+  };
+  const badge = w => w.cat === 'book' ? (lang === 'en' ? 'Book' : 'Buku')
+    : w.cat === 'dissertation' ? (lang === 'en' ? 'Dissertation' : 'Disertasi')
+    : (w.badge || (lang === 'en' ? 'Journal article' : 'Artikel jurnal'));
+
+  const renderWorks = () => {
+    const list = works.filter(w => (cat === 'all' || w.cat === cat) && (yr === 'all' || String(w.year) === yr)).sort((a, b) => b.year - a.year);
+    document.getElementById('plist').innerHTML = list.map(w => {
+      const i = works.indexOf(w);
+      const title = w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title)}</a>` : esc(w.title);
+      const meta = w.cat === 'book'
+        ? `<p class="pa"><b>${esc(T(w.book.kind).split('·').slice(1).join('·').trim())}</b> — <i>${esc(T(w.book.status))}</i></p>`
+        : `<p class="pa"><b>${esc(w.authors)}</b> — <i>${esc(w.venue)}</i></p><p class="pn">${esc(T(w.role))} · ${esc(T(w.note))}</p>`;
+      const ca = lang === 'en' ? 'Copy APA' : 'Salin APA';
+      return `<article class="pub"><div><div class="pb"><span class="y">${esc(w.year)}</span><span class="t">${esc(badge(w))}</span></div><h3>${title}</h3>${meta}</div><div class="pbtn"><button type="button" data-i="${i}" data-f="apa"><svg class="ico" style="width:14px;height:14px"><use href="#i-copy"/></svg>${ca}</button><button type="button" data-i="${i}" data-f="bib"><svg class="ico" style="width:14px;height:14px"><use href="#i-code"/></svg>BibTeX</button></div></article>`;
+    }).join('');
+    document.getElementById('empty').style.display = list.length ? 'none' : 'block';
+  };
 
   const render = () => {
-    document.getElementById('ids').innerHTML = (D.ids || []).map(i =>
-      `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a></li>`).join('');
-    const pubs = (D.publications || []).filter(p => filter === 'all' || String(p.year) === filter);
-    document.getElementById('pubs').innerHTML = pubs.map(p => {
-      const title = p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title);
-      const kind = p.type === 'dissertation' ? (lang === 'en' ? 'Dissertation' : 'Disertasi') : (lang === 'en' ? 'Journal article' : 'Artikel jurnal');
-      return `<li><span class="yr">${esc(p.year)}</span><div><h3>${title}</h3><p class="meta">${esc(p.authors)} · <i>${esc(p.venue)}</i></p><span class="tag">${esc(kind)} · ${esc(t(p.role))}</span></div><p class="note">${esc(t(p.note))}</p></li>`;
-    }).join('');
-    document.getElementById('books').innerHTML = (D.books || []).map(b =>
-      `<div class="book"><span class="yr">${esc(b.year)}</span><h3>${esc(b.title)}</h3><p>${esc(t(b.kind))}</p><p>${esc(t(b.status))}</p></div>`).join('');
-    const hd = lang === 'en' ? ['Course','Program','Tools'] : ['Mata kuliah','Program','Perangkat'];
-    document.getElementById('teach').innerHTML = (D.teaching || []).map(c =>
-      `<tr><td data-l="${hd[0]}"><b>${esc(c.course)}</b></td><td data-l="${hd[1]}">${esc(t(c.where))}</td><td data-l="${hd[2]}">${esc(t(c.tools))}</td></tr>`).join('');
-    const hb = lang === 'en' ? ['Journal','Role'] : ['Jurnal','Peran'];
-    document.getElementById('boards').innerHTML = (D.boards || []).map(b =>
-      `<tr><td data-l="${hb[0]}"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.journal)}</a><br><span class="meta">${esc(b.pub)}</span></td><td data-l="${hb[1]}">${esc(b.role)}</td></tr>`).join('');
-    document.getElementById('talks').innerHTML = (D.talks || []).map(k =>
-      `<li><time>${esc(t(k.date))}</time><div><h3>${esc(t(k.title))}</h3><p>${esc(t(k.role))} · ${esc(t(k.where))}</p></div></li>`).join('');
-    document.getElementById('upd').textContent = t(D.updated);
-    drawPage();
+    document.getElementById('ids').innerHTML = (D.ids || []).map(i => `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}${i.name === 'SINTA' ? ' ID: ' + esc(i.code) : ''}</a></li>`).join('');
+    document.getElementById('st-pub').textContent = (D.publications || []).length;
+    document.getElementById('st-book').textContent = (D.books || []).filter(b => !/Naskah|Manuscript/.test(b.status.id)).length;
+    document.getElementById('st-board').textContent = (D.boards || []).length;
+    const years = [...new Set(works.map(w => w.year))].sort((a, b) => b - a);
+    document.getElementById('yr').innerHTML = `<option value="all">${lang === 'en' ? 'All years' : 'Semua tahun'}</option>` + years.map(y => `<option value="${y}"${String(y) === yr ? ' selected' : ''}>${y}</option>`).join('');
+    renderWorks();
+    document.getElementById('courses').innerHTML = (D.teaching || []).map(c => `<div class="course"><span class="chip">${/STIKES/.test(c.where.id) ? 'STIKES Dirgahayu' : 'UWGM'}</span><h3>${esc(c.course)}</h3><p>${esc(T(c.where))}</p><p class="tool">${esc(T(c.tools))}</p></div>`).join('');
+    document.getElementById('boards').innerHTML = (D.boards || []).map((b, i) => `<div class="it${i ? '' : ' first'}"><span>${esc(b.role)}</span><h4><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.journal)}</a></h4><p>${esc(b.pub)}</p></div>`).join('');
+    document.getElementById('talks').innerHTML = (D.talks || []).map(k => `<div class="box"><div class="row"><b>${esc(T(k.date))}</b><span>${esc(T(k.role))}</span></div><h4>${esc(T(k.title))}</h4><p>${esc(T(k.where))}</p></div>`).join('');
+    document.getElementById('upd').textContent = T(D.updated);
   };
 
   const setLang = (l, save) => {
@@ -379,50 +561,30 @@ table{font-size:13.5px}
     render();
   };
 
-  /* annotated page: text lines, highlighter marks, six margin notes */
-  const svg = document.getElementById('pageSvg');
-  const notes = ['Comprehension','Analysis','Interpretation','Evaluation','Hidden knowledge','Connection'];
-  function drawPage() {
-    const W = svg.clientWidth, H = svg.clientHeight;
-    if (!W || !H) return;
-    const narrow = W < 440;
-    const px = 10, py = 14, pw = narrow ? W - 20 : W - 196, ph = H - 28;
-    const tx = px + 28, tw = pw - 56, rows = 18, gap = (ph - 96) / rows;
-    let s = 7, rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
-    let out = `<rect x="${px + 8}" y="${py + 8}" width="${pw}" height="${ph}" rx="4" fill="var(--rule)"/>`;
-    out += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="4" fill="var(--bg)" stroke="var(--rule)"/>`;
-    out += `<rect x="${tx}" y="${py + 30}" width="${tw * 0.62}" height="12" rx="3" fill="var(--ink)"/>`;
-    out += `<rect x="${tx}" y="${py + 52}" width="${tw * 0.38}" height="7" rx="3" fill="var(--muted)" opacity=".6"/>`;
-    const marks = [2, 5, 8, 11, 14, 16];
-    for (let r = 0; r < rows; r++) {
-      const y = py + 84 + r * gap, w = r % 6 === 5 ? tw * (0.35 + rnd() * 0.2) : tw * (0.86 + rnd() * 0.14);
-      const m = marks.indexOf(r);
-      if (m > -1) {
-        const hx = tx + tw * (0.05 + rnd() * 0.25), hw = tw * (0.3 + rnd() * 0.25);
-        out += `<rect class="mk" x="${hx}" y="${y - 7}" width="${hw}" height="13" rx="2" fill="var(--hl)" opacity=".85"/>`;
-        if (!narrow) {
-          const ny = y + 1, nx = px + pw + 22;
-          out += `<path d="M${hx + hw + 2} ${y}C${px + pw - 8} ${y} ${nx - 30} ${ny} ${nx - 6} ${ny}" fill="none" stroke="var(--pen)" stroke-width="1.2"/>`;
-          out += `<circle cx="${nx - 4}" cy="${ny}" r="3" fill="var(--pen)"/>`;
-          out += `<text x="${nx + 6}" y="${ny + 5}" font-size="14" font-family="Inter,sans-serif" font-weight="600" fill="var(--pen)">${m + 1}. ${notes[m]}</text>`;
-        } else {
-          out += `<circle cx="${px + pw - 16}" cy="${y}" r="10" fill="var(--pen)"/><text x="${px + pw - 16}" y="${y + 4.5}" text-anchor="middle" font-size="12" font-family="Inter,sans-serif" font-weight="600" fill="var(--bg)">${m + 1}</text>`;
-        }
-      }
-      out += `<rect x="${tx}" y="${y - 2}" width="${w}" height="4" rx="2" fill="var(--ink)" opacity=".55"/>`;
-    }
-    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    svg.innerHTML = out;
-  }
-  const ro = new ResizeObserver(drawPage); ro.observe(svg);
-
   document.getElementById('b-id').addEventListener('click', () => setLang('id', true));
   document.getElementById('b-en').addEventListener('click', () => setLang('en', true));
-  document.querySelectorAll('.tools button').forEach(b => b.addEventListener('click', () => {
-    filter = b.dataset.f;
-    document.querySelectorAll('.tools button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    render();
+  document.querySelectorAll('.pills button').forEach(b => b.addEventListener('click', () => {
+    cat = b.dataset.c;
+    document.querySelectorAll('.pills button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    renderWorks();
   }));
+  document.getElementById('yr').addEventListener('change', e => { yr = e.target.value; renderWorks(); });
+  document.getElementById('plist').addEventListener('click', async e => {
+    const btn = e.target.closest('button[data-i]'); if (!btn) return;
+    const w = works[+btn.dataset.i], text = btn.dataset.f === 'apa' ? apa(w) : bib(w);
+    const out = document.getElementById('copied');
+    try { await navigator.clipboard.writeText(text); out.textContent = lang === 'en' ? 'Citation copied.' : 'Sitasi disalin.'; setTimeout(() => { out.textContent = ''; }, 2500); }
+    catch (err) { out.textContent = text; }
+  });
+  document.getElementById('form').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = document.getElementById('f-name').value.trim(), m = document.getElementById('f-msg').value.trim();
+    const out = document.getElementById('f-out');
+    if (!n || !m) { out.textContent = lang === 'en' ? 'Please fill in your name and message.' : 'Mohon isi nama dan pesan.'; return; }
+    const org = document.getElementById('f-org').value.trim(), ty = document.getElementById('f-type').value;
+    location.href = `mailto:dedirahmannur@uwgm.ac.id?subject=${encodeURIComponent(ty + ' — ' + n)}&body=${encodeURIComponent(m + '\n\n' + n + (org ? '\n' + org : ''))}`;
+    out.textContent = lang === 'en' ? 'Your email app should open now. If it does not, write to dedirahmannur@uwgm.ac.id.' : 'Aplikasi email Anda akan terbuka. Jika tidak, kirim ke dedirahmannur@uwgm.ac.id.';
+  });
 
   let start = 'id';
   const h = (location.hash || '').slice(1).toLowerCase();
